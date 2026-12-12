@@ -1,1 +1,30 @@
-{"ciclo": 1, "usadas": [], "shorts": []}
+{
+ "ciclo": 1,
+ "usadas": [
+  "película:Charlie y la fábrica de chocolate",
+  "película:Los Increíbles",
+  "película:Thor",
+  "película:Titanic",
+  "película:Tornado",
+  "película:Una aventura extraordinaria"
+ ],
+ "shorts": [
+  {
+   "nombre": "e20261212-2151-1",
+   "fecha": "2026-12-12T21:53:28.000Z",
+   "tema": "película",
+   "palabras": [
+    "Thor",
+    "Titanic",
+    "Los Increíbles",
+    "Charlie y la fábrica de chocolate",
+    "Tornado",
+    "Una aventura extraordinaria"
+   ],
+   "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
+   "url": "https://youtube.com/shorts/CR_dHWTKlw8",
+   "modo": "privado",
+   "publica": null
+  }
+ ]
+}
