@@ -1,12 +1,24 @@
 {
  "ciclo": 1,
  "usadas": [
+  "país:Canadá",
+  "país:Colombia",
+  "país:Egipto",
+  "país:Islandia",
+  "país:Mongolia",
+  "país:México",
   "película:Charlie y la fábrica de chocolate",
   "película:Los Increíbles",
   "película:Thor",
   "película:Titanic",
   "película:Tornado",
-  "película:Una aventura extraordinaria"
+  "película:Una aventura extraordinaria",
+  "serie:La casa de papel",
+  "serie:La familia Addams",
+  "serie:One Piece",
+  "serie:Scooby-Doo",
+  "serie:The Bear",
+  "serie:The Last of Us"
  ],
  "shorts": [
   {
@@ -25,6 +37,40 @@
    "url": "https://youtube.com/shorts/CR_dHWTKlw8",
    "modo": "privado",
    "publica": null
+  },
+  {
+   "nombre": "e20261212-2155-1",
+   "fecha": "2026-12-12T21:58:44.000Z",
+   "tema": "país",
+   "palabras": [
+    "México",
+    "Egipto",
+    "Canadá",
+    "Colombia",
+    "Islandia",
+    "Mongolia"
+   ],
+   "titulo": "☕🦋💐 ¿Qué país es? Solo el 10% acierta las 6 #shorts",
+   "url": "https://youtube.com/shorts/0c-jrJRDhwM",
+   "modo": "programado",
+   "publica": "2026-12-12T23:00:00.000Z"
+  },
+  {
+   "nombre": "e20261212-2155-2",
+   "fecha": "2026-12-12T21:58:47.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Scooby-Doo",
+    "La casa de papel",
+    "One Piece",
+    "La familia Addams",
+    "The Last of Us",
+    "The Bear"
+   ],
+   "titulo": "👨‍👩‍👧🦇⚰️ ¿Qué serie es? Solo el 10% acierta las 6 #shorts",
+   "url": "https://youtube.com/shorts/0VPoaMZ4DSU",
+   "modo": "programado",
+   "publica": "2026-12-13T01:30:00.000Z"
   }
  ]
 }
