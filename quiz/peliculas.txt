@@ -1,0 +1,63 @@
+# emojis (separados por espacio) | respuesta | dificultad 1-5
+🦁 👑|El rey león|1
+🚢 🧊 💔|Titanic|1
+🤠 🚀 🧸|Toy Story|1
+🕷️ 🧑 🏙️|Spider-Man|1
+🦇 🌃 🦸|Batman|1
+⚡ 🧙 👓|Harry Potter|1
+❄️ 👸 ⛄|Frozen|1
+🔍 🐠|Buscando a Nemo|1
+🦖 🏝️ 🧬|Jurassic Park|1
+👻 🚫 🔫|Los Cazafantasmas|1
+🐼 🥋|Kung Fu Panda|1
+🟢 👹 🏰|Shrek|1
+🍌 👓 🟡|Los Minions|2
+👹 👶 🚪|Monsters, Inc.|2
+🐀 👨‍🍳|Ratatouille|2
+👴 🎈 🏠|Up|2
+🧜‍♀️ 🐚 🦀|La sirenita|2
+🧞 🪔 🐒|Aladdín|2
+🌹 👸 🐺|La bella y la bestia|2
+🚗 🏁 ⚡|Cars|2
+🤖 🌱 🚀|WALL-E|2
+🐘 🎪 👂|Dumbo|2
+🐒 🌴 👨|Tarzán|2
+🍎 👸 🪞|Blancanieves|2
+👠 🎃 🕛|La Cenicienta|2
+🐶 ⚫ ⚪|101 dálmatas|2
+🦸 👨‍👩‍👧‍👦 😷|Los Increíbles|2
+😊 😢 😡 🧠|Intensamente|2
+💀 🎸 🌼|Coco|2
+🐉 🧒 ⚔️|Cómo entrenar a tu dragón|2
+🦍 🏙️ ✈️|King Kong|2
+🦈 🏖️ 🩸|Tiburón|2
+👽 🚲 🌕|E.T.|2
+🏠 👦 🎄|Mi pobre angelito|3
+🕶️ 💊 🐇|Matrix|3
+⏰ 🚗 ⚡|Volver al futuro|3
+🥊 🏃 🥩|Rocky|3
+💍 🌋 🧙|El señor de los anillos|3
+🏴‍☠️ 🦜 ⚓|Piratas del Caribe|3
+🤡 🎈 🌧️|It|3
+🤖 🔫 🕶️|Terminator|3
+🐝 🎬 🍯|Bee Movie|3
+🦒 🦓 🦛 🏝️|Madagascar|3
+🐧 🕺 ❄️|Happy Feet|3
+🐿️ 🌰 🧊|La era del hielo|3
+🏎️ 💨 👨‍👩‍👦|Rápidos y furiosos|3
+🏃 🍫 🪶|Forrest Gump|4
+👨‍🚀 🕳️ 🌽|Interestelar|4
+🧑‍🚀 🔴 🥔|Misión rescate|4
+🌪️ 👠 🦁|El mago de Oz|4
+🎩 🍫 🏭|Charlie y la fábrica de chocolate|3
+✂️ ✋ ❄️|El joven manos de tijera|4
+🐺 💵 📈|El lobo de Wall Street|4
+👗 👠 😈|El diablo viste a la moda|4
+🌊 🐅 🚣|Una aventura extraordinaria|5
+🏝️ 🏐 📦|Náufrago|5
+💤 🌀 🏙️|El origen|5
+🤫 👽 👂|Un lugar en silencio|5
+🐎 ⚔️ 🏟️|Gladiador|4
+👔 🥊 🧼|El club de la pelea|5
+🎹 🏚️ 🎖️|El pianista|5
+🧔 🌊 🐋 🪵|Pinocho|3

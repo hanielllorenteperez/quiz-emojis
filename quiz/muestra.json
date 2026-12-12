@@ -1,0 +1,16 @@
+{
+ "tema": "película",
+ "voz": "es-MX-JorgeNeural",
+ "ritmo": "+8%",
+ "musica": "monkeys-spinning-monkeys.mp3",
+ "intro": "¡Adivina la película solo con emojis! ¿Llegas a la seis?",
+ "outro": "¿Cuántas acertaste? ¡Escríbelo en los comentarios y suscríbete!",
+ "rondas": [
+  {"emojis": ["🦁","👑"], "opciones": ["Madagascar","El rey león","Tarzán"], "correcta": 1, "pregunta": "Esta es fácil.", "respuesta": "¡El rey león!"},
+  {"emojis": ["🔍","🐠"], "opciones": ["Buscando a Nemo","El espantatiburones","La sirenita"], "correcta": 0, "pregunta": "¿Y esta?", "respuesta": "¡Buscando a Nemo!"},
+  {"emojis": ["🐀","👨‍🍳"], "opciones": ["Stuart Little","Chef a domicilio","Ratatouille"], "correcta": 2, "pregunta": "Nivel medio.", "respuesta": "¡Ratatouille!"},
+  {"emojis": ["👴","🎈","🏠"], "opciones": ["Up","Gru, mi villano favorito","El castillo ambulante"], "correcta": 0, "pregunta": "Ahora se pone difícil.", "respuesta": "¡Up!"},
+  {"emojis": ["🏃","🍫","🪶"], "opciones": ["Carros de fuego","Forrest Gump","Charlie y la fábrica de chocolate"], "correcta": 1, "pregunta": "Solo para expertos.", "respuesta": "¡Forrest Gump!"},
+  {"emojis": ["🏝️","🏐","📦"], "opciones": ["La playa","Jumanji","Náufrago"], "correcta": 2, "pregunta": "¡La imposible!", "respuesta": "¡Náufrago!"}
+ ]
+}
