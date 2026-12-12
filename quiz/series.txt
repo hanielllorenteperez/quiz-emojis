@@ -1,0 +1,42 @@
+# emojis | serie | dificultad 1-5
+🟡 👨‍👩‍👧‍👦 🍩|Los Simpson|1
+🧽 🍍 🌊|Bob Esponja|1
+🐭 🐱 🔨|Tom y Jerry|1
+🐷 👨‍👩‍👦 🌧️|Peppa Pig|1
+🐶 👮 🚒|Paw Patrol|1
+🧒 👧 🕵️ 🏚️|Scooby-Doo|1
+🔴 🎭 💰|La casa de papel|1
+🦑 🎮 💀|El juego del calamar|1
+🚲 🔦 👾|Stranger Things|2
+🐉 👑 ⚔️|Juego de tronos|2
+☕ 🛋️ 👫|Friends|2
+🧟 🚶 🔫|The Walking Dead|2
+👨‍🔬 🧪 💰|Breaking Bad|2
+🖤 🎻 🫳|Merlina|2
+👨‍⚕️ 💊 🦯|Dr. House|3
+🐴 🎬 🍸|BoJack Horseman|4
+🍕 🐢 🥷|Las Tortugas Ninja|2
+🐉 🟠 ⭐|Dragon Ball|1
+🍥 🦊 🥷|Naruto|1
+👒 🏴‍☠️ 🍖|One Piece|2
+⚡ 🐭 ⚾|Pokémon|1
+🗡️ 👹 🎴|Demon Slayer|3
+🧱 🪜 👣|Prison Break|3
+✈️ 🏝️ ❓|Perdidos|3
+👑 🇬🇧 🏰|The Crown|3
+🔍 🎻 🕵️|Sherlock|3
+🏥 💉 💔|Grey's Anatomy|3
+🚀 👽 🖖|Star Trek|4
+👨‍👩‍👧 🦇 ⚰️|La familia Addams|3
+🧔 🪓 ⛵|Vikingos|2
+🤠 🤖 🏜️|Westworld|5
+🪞 📱 😱|Black Mirror|4
+🧙 🐺 ⚔️|The Witcher|4
+💼 📎 😂|The Office|4
+🏭 ☢️ 🚨|Chernobyl|4
+🐻 🍳 🔪|The Bear|5
+🍄 🧟 👧|The Last of Us|4
+🧪 🦸 🩸|The Boys|4
+⛏️ 🕳️ ⏳|Dark|5
+💊 💵 🌿|Narcos|5
+🩺 🧠 🧩|The Good Doctor|5

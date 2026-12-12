@@ -3,7 +3,7 @@
 
   python quiz/fabrica_quiz.py comprobar      -> revisa las listas
   python quiz/fabrica_quiz.py preparar 2     -> deja 2 recetas nuevas en quiz/hoy/*.json
-Alterna «película» y «país». Lo ya usado se apunta en quiz/estado-bot.json (lo hace subir_quiz.py).
+Alterna «película», «país» y «serie». Lo ya usado se apunta en quiz/estado-bot.json (lo hace subir_quiz.py).
 """
 import json
 import random
@@ -14,7 +14,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 ESTADO = AQUI / "estado-bot.json"
 HOY = AQUI / "hoy"
-TEMAS = {"película": "peliculas.txt", "país": "paises.txt"}
+TEMAS = {"película": "peliculas.txt", "país": "paises.txt", "serie": "series.txt"}
 MUSICA = ("monkeys-spinning-monkeys.mp3", "Monkeys Spinning Monkeys")
 DIFICULTADES = [1, 1, 2, 3, 4, 5]
 PREGUNTAS = [["Esta es fácil."], ["¿Y esta?", "Otra sencilla."], ["Nivel medio.", "¿Y esta otra?"],
@@ -62,13 +62,13 @@ def receta(tema, elegidos, cosas, rnd):
         rnd.shuffle(ops)
         rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"],
                        "pregunta": rnd.choice(PREGUNTAS[i]), "respuesta": f"¡{c['nombre']}!"})
-    art = "la película" if tema == "película" else "el país"
+    art = {"película": "la película", "país": "el país", "serie": "la serie"}[tema]
     intro = rnd.choice([f"¡Adivina {art} solo con emojis! ¿Llegas a la seis?",
                         f"Seis retos de emojis. ¿Adivinas {art}?",
                         f"Solo el diez por ciento acierta las seis. ¡Adivina {art}!"])
     outro = rnd.choice(["¿Cuántas acertaste? ¡Escríbelo en los comentarios y suscríbete!",
                         "¿Cuántas sabías? ¡Cuéntamelo y suscríbete para más!"])
-    icono = "🎬" if tema == "película" else "🌍"
+    icono = {"película": "🎬", "país": "🌍", "serie": "📺"}[tema]
     titulo = rnd.choice([f"Adivina {art} con emojis {icono} ¿Llegas a la 6?",
                          f"{''.join(elegidos[3]['emojis'])} ¿Qué {tema} es? Solo el 10% acierta las 6",
                          f"Quiz de emojis: adivina {art} {icono}"]) + " #shorts"

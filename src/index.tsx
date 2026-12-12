@@ -205,7 +205,7 @@ const Inicio: React.FC<{ d: Datos }> = ({ d }) => {
       <Fondo n={0} emojis={todos} />
       <div style={{ position: "absolute", top: 150, width: 1080, display: "flex", justifyContent: "center", transform: `scale(${spring({ frame: f, fps: FPS, config: { damping: 10 } })})` }}><Logo t={1.5} /></div>
       <div style={{ position: "absolute", top: 380, width: 1080 }}>
-        <Texto size={110} borde={10}>ADIVINA LA<br />{d.receta.tema.toUpperCase()}</Texto>
+        <Texto size={110} borde={10}>ADIVINA {d.receta.tema === "país" ? "EL" : "LA"}<br />{d.receta.tema.toUpperCase()}</Texto>
         <Texto size={62} borde={6} color="#ffd23f" style={{ marginTop: 20 }}>solo con emojis</Texto>
       </div>
       <div style={{ position: "absolute", top: 830, width: 1080, display: "flex", justifyContent: "center", gap: 30 }}>
