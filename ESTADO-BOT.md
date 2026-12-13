@@ -12,3 +12,11 @@
 ### 2026-12-12 21:58 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49031167218)
 - ☕🦋💐 ¿Qué país es? Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/0c-jrJRDhwM (público el 2026-12-12T23:00:00.000Z UTC)
 - 👨‍👩‍👧🦇⚰️ ¿Qué serie es? Solo el 10% acierta las 6 #shorts → https://youtube.com/shorts/0VPoaMZ4DSU (público el 2026-12-13T01:30:00.000Z UTC)
+
+### 2026-12-13 09:05 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49089832825)
+- Quiz de emojis: adivina la película 🎬 #shorts → https://youtube.com/shorts/C9kC6Hlqi8Y (público el 2026-12-13T13:00:00.000Z UTC)
+- Quiz de emojis: adivina el país 🌍 #shorts → https://youtube.com/shorts/wPCU-iLctIk (público el 2026-12-13T15:30:00.000Z UTC)
+- Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/nuCu6J5yL4g (público el 2026-12-13T18:00:00.000Z UTC)
+- Quiz de emojis: adivina la película 🎬 #shorts → https://youtube.com/shorts/01_TdvnIV4g (público el 2026-12-13T20:30:00.000Z UTC)
+- Quiz de emojis: adivina el país 🌍 #shorts → https://youtube.com/shorts/xIO0kF5M18o (público el 2026-12-13T23:00:00.000Z UTC)
+- Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/gCYiQKELkDQ (público el 2026-12-14T01:30:00.000Z UTC)

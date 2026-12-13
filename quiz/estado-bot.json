@@ -1,23 +1,59 @@
 {
  "ciclo": 1,
  "usadas": [
+  "país:Argentina",
+  "país:Australia",
+  "país:Bélgica",
   "país:Canadá",
   "país:Colombia",
+  "país:Dinamarca",
   "país:Egipto",
+  "país:Estados Unidos",
+  "país:India",
   "país:Islandia",
+  "país:Italia",
   "país:Mongolia",
   "país:México",
+  "país:República Dominicana",
+  "país:Rumanía",
+  "país:Rusia",
+  "país:Sudáfrica",
+  "país:Uruguay",
+  "película:Blancanieves",
+  "película:Buscando a Nemo",
   "película:Charlie y la fábrica de chocolate",
+  "película:El lobo de Wall Street",
+  "película:El mago de Oz",
+  "película:El origen",
+  "película:Frozen",
+  "película:La guerra de las galaxias",
   "película:Los Increíbles",
+  "película:Pinocho",
+  "película:Super Mario Bros.",
   "película:Thor",
   "película:Titanic",
   "película:Tornado",
+  "película:Toy Story",
+  "película:Un lugar en silencio",
   "película:Una aventura extraordinaria",
+  "película:Volver al futuro",
+  "serie:Black Mirror",
+  "serie:Breaking Bad",
+  "serie:Dark",
+  "serie:El juego del calamar",
   "serie:La casa de papel",
   "serie:La familia Addams",
+  "serie:Las Tortugas Ninja",
+  "serie:Los Simpson",
+  "serie:Narcos",
   "serie:One Piece",
+  "serie:Peppa Pig",
+  "serie:Pokémon",
   "serie:Scooby-Doo",
+  "serie:Sherlock",
+  "serie:Star Trek",
   "serie:The Bear",
+  "serie:The Crown",
   "serie:The Last of Us"
  ],
  "shorts": [
@@ -71,6 +107,108 @@
    "url": "https://youtube.com/shorts/0VPoaMZ4DSU",
    "modo": "programado",
    "publica": "2026-12-13T01:30:00.000Z"
+  },
+  {
+   "nombre": "e20261213-0857-1",
+   "fecha": "2026-12-13T09:04:46.000Z",
+   "tema": "película",
+   "palabras": [
+    "Buscando a Nemo",
+    "Frozen",
+    "Blancanieves",
+    "Pinocho",
+    "El mago de Oz",
+    "El origen"
+   ],
+   "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
+   "url": "https://youtube.com/shorts/C9kC6Hlqi8Y",
+   "modo": "programado",
+   "publica": "2026-12-13T13:00:00.000Z"
+  },
+  {
+   "nombre": "e20261213-0857-2",
+   "fecha": "2026-12-13T09:04:49.000Z",
+   "tema": "país",
+   "palabras": [
+    "Argentina",
+    "Australia",
+    "India",
+    "República Dominicana",
+    "Uruguay",
+    "Dinamarca"
+   ],
+   "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
+   "url": "https://youtube.com/shorts/wPCU-iLctIk",
+   "modo": "programado",
+   "publica": "2026-12-13T15:30:00.000Z"
+  },
+  {
+   "nombre": "e20261213-0857-3",
+   "fecha": "2026-12-13T09:04:52.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Pokémon",
+    "El juego del calamar",
+    "Breaking Bad",
+    "The Crown",
+    "Black Mirror",
+    "Dark"
+   ],
+   "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
+   "url": "https://youtube.com/shorts/nuCu6J5yL4g",
+   "modo": "programado",
+   "publica": "2026-12-13T18:00:00.000Z"
+  },
+  {
+   "nombre": "e20261213-0857-4",
+   "fecha": "2026-12-13T09:04:54.000Z",
+   "tema": "película",
+   "palabras": [
+    "Super Mario Bros.",
+    "Toy Story",
+    "La guerra de las galaxias",
+    "Volver al futuro",
+    "El lobo de Wall Street",
+    "Un lugar en silencio"
+   ],
+   "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
+   "url": "https://youtube.com/shorts/01_TdvnIV4g",
+   "modo": "programado",
+   "publica": "2026-12-13T20:30:00.000Z"
+  },
+  {
+   "nombre": "e20261213-0857-5",
+   "fecha": "2026-12-13T09:04:57.000Z",
+   "tema": "país",
+   "palabras": [
+    "Italia",
+    "Estados Unidos",
+    "Rusia",
+    "Bélgica",
+    "Sudáfrica",
+    "Rumanía"
+   ],
+   "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
+   "url": "https://youtube.com/shorts/xIO0kF5M18o",
+   "modo": "programado",
+   "publica": "2026-12-13T23:00:00.000Z"
+  },
+  {
+   "nombre": "e20261213-0857-6",
+   "fecha": "2026-12-13T09:05:00.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Los Simpson",
+    "Peppa Pig",
+    "Las Tortugas Ninja",
+    "Sherlock",
+    "Star Trek",
+    "Narcos"
+   ],
+   "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
+   "url": "https://youtube.com/shorts/gCYiQKELkDQ",
+   "modo": "programado",
+   "publica": "2026-12-14T01:30:00.000Z"
   }
  ]
 }
