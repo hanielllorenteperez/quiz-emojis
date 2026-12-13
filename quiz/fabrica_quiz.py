@@ -54,7 +54,15 @@ def elegir(cosas, usadas, tema, rnd):
     return elegidos
 
 
-def receta(tema, elegidos, cosas, rnd):
+def sin_repetir(opciones, previos, rnd):
+    """Un título que no se haya usado en los últimos 60 Shorts (ni en esta tanda)."""
+    libres = [t for t in opciones if t not in previos]
+    t = rnd.choice(libres or opciones)
+    previos.add(t)
+    return t
+
+
+def receta(tema, elegidos, cosas, rnd, previos, n):
     rondas = []
     for i, c in enumerate(elegidos):
         falsas = rnd.sample([x["nombre"] for x in cosas if x["nombre"] != c["nombre"] and abs(x["dif"] - c["dif"]) <= 1], 2)
@@ -63,21 +71,55 @@ def receta(tema, elegidos, cosas, rnd):
         rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"],
                        "pregunta": rnd.choice(PREGUNTAS[i]), "respuesta": f"¡{c['nombre']}!"})
     art = {"película": "la película", "país": "el país", "serie": "la serie"}[tema]
+    plural = {"película": "películas", "país": "países", "serie": "series"}[tema]
+    escondidas = {"película": "escondidas", "país": "escondidos", "serie": "escondidas"}[tema]
+    formato = "abierto" if n % 3 == 2 else "opciones"   # 1 de cada 3 sin opciones A/B/C
     intro = rnd.choice([f"¡Adivina {art} solo con emojis! ¿Llegas a la seis?",
                         f"Seis retos de emojis. ¿Adivinas {art}?",
-                        f"Solo el diez por ciento acierta las seis. ¡Adivina {art}!"])
+                        f"Hay seis {plural} {escondidas} en estos emojis. ¡Vamos!",
+                        f"A ver cuánto sabes de {plural}. ¡Tres segundos cada una!" if tema != "país" else "A ver cuánto sabes de países. ¡Tres segundos cada uno!",
+                        f"Empieza fácil y termina imposible. ¿Adivinas {art}?",
+                        f"Mira los emojis y piensa rápido. ¿Cuál es {art}?",
+                        f"Reto de {plural} con emojis. ¡Apunta tus aciertos!"])
+    if formato == "abierto":
+        intro = rnd.choice([f"Hoy sin opciones. ¿Adivinas {art} solo con emojis?",
+                            f"Modo difícil: seis {plural} y ninguna opción. ¡Vamos!"])
     outro = rnd.choice(["¿Cuántas acertaste? ¡Escríbelo en los comentarios y suscríbete!",
-                        "¿Cuántas sabías? ¡Cuéntamelo y suscríbete para más!"])
+                        "¿Cuántas sabías? ¡Cuéntamelo y suscríbete para más!",
+                        "¿Cuál te costó más? ¡Te leo en los comentarios!",
+                        "Deja tu puntuación abajo y vuelve por el siguiente reto."])
+    gancho = rnd.choice(["¿Llegas a la 6?", "¿Cuántas sacas?", "3 segundos cada una", "De fácil a imposible", "¿Puedes con la última?"])
+    if formato == "abierto":
+        gancho = "¡SIN opciones!"
     icono = {"película": "🎬", "país": "🌍", "serie": "📺"}[tema]
-    titulo = rnd.choice([f"Adivina {art} con emojis {icono} ¿Llegas a la 6?",
-                         f"{''.join(elegidos[3]['emojis'])} ¿Qué {tema} es? Solo el 10% acierta las 6",
-                         f"Quiz de emojis: adivina {art} {icono}"]) + " #shorts"
+    e = ["".join(c["emojis"]) for c in elegidos]
+    titulos = [f"Adivina {art} con emojis {icono} ¿Llegas a la 6?",
+               f"{e[3]} ¿Qué {tema} es? 6 retos de emojis",
+               f"{e[0]} Empieza fácil… y acaba en {e[5]}",
+               f"¿Reconoces {art} en {e[2]}? {icono}",
+               f"{e[4]} Esta es de nivel experto {icono}",
+               f"{e[5]} ¿Puedes con la última? {icono}",
+               f"6 {plural} {escondidas} en emojis {icono}",
+               f"{e[1]} Tienes 3 segundos: adivina {art}",
+               f"¿Cuánto sabes de {plural}? Pruébalo con emojis {icono}",
+               f"{e[2]} + 5 {plural} más para adivinar {icono}",
+               f"De {e[0]} a {e[5]}: reto de {plural} {icono}",
+               f"Piensa rápido: ¿qué {tema} es {e[3]}?"]
+    if formato == "abierto":
+        titulos = [f"{e[3]} Sin opciones: ¿qué {tema} es? {icono}",
+                   f"Modo difícil {icono}: adivina {art} sin ayuda",
+                   f"6 {plural} {escondidas} y ninguna pista {e[4]}",
+                   f"¿Te atreves sin opciones? {e[5]} {icono}"]
+    titulo = sin_repetir(titulos, previos, rnd) + " #shorts"
+    pregunta_abajo = rnd.choice(["¿Cuántas acertaste? 👇 Escríbelo en los comentarios.",
+                                 "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.",
+                                 "Deja tu puntuación del 0 al 6 👇"])
     lista = "\n".join(f"{i + 1}. {''.join(c['emojis'])} → {c['nombre']}" for i, c in enumerate(elegidos))
-    descripcion = (f"¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n{lista}\n\n"
+    descripcion = (f"{pregunta_abajo}\n\nRespuestas:\n{lista}\n\n"
                    f"#emojis #quiz #adivina #shorts\n\nMúsica: «{MUSICA[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.")
     return {
         "modo": tema, "tema": tema, "voz": "es-MX-JorgeNeural", "ritmo": "+8%", "musica": MUSICA[0],
-        "intro": intro, "outro": outro, "rondas": rondas, "claves": [f"{tema}:{c['nombre']}" for c in elegidos],
+        "intro": intro, "outro": outro, "formato": formato, "gancho": gancho, "estilo": n % 3, "rondas": rondas, "claves": [f"{tema}:{c['nombre']}" for c in elegidos],
         "youtube": {"titulo": titulo[:100], "descripcion": descripcion,
                     "etiquetas": ["adivina con emojis", "quiz de emojis", "emojis", "adivina " + art, "quiz", "trivia", "reto"]},
     }
@@ -92,10 +134,11 @@ def preparar(cuantos):
     ahora = datetime.now(timezone.utc)
     rnd = random.Random(ahora.timestamp())
     hechos = []
+    previos = {s.get('titulo', '').replace(' #shorts', '') for s in estado['shorts'][-60:]}
     for k in range(1, cuantos + 1):
         tema = list(TEMAS)[(len(estado["shorts"]) + k - 1) % len(TEMAS)]
         cosas = cargar(tema)
-        r = receta(tema, elegir(cosas, usadas, tema, rnd), cosas, rnd)
+        r = receta(tema, elegir(cosas, usadas, tema, rnd), cosas, rnd, previos, len(estado['shorts']) + k - 1)
         nombre = f"e{ahora:%Y%m%d-%H%M}-{k}"
         (HOY / f"{nombre}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
         hechos.append(nombre)

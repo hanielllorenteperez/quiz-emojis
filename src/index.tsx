@@ -18,7 +18,7 @@ const FONDO = [["#7c3aed", "#2e1065"], ["#db2777", "#500724"], ["#2563eb", "#0b1
 
 type Ronda = { emojis: string[]; opciones: string[]; correcta: number };
 type Datos = {
-  receta: { tema: string; musica: string; rondas: Ronda[] };
+  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; gancho?: string; estilo?: number };
   carpeta: string; intro: number; outro: number; rondas: { q: number; a: number }[];
 };
 
@@ -61,9 +61,12 @@ const Emo: React.FC<{ e: string; size: number; style?: React.CSSProperties }> = 
   <div style={{ fontFamily: EMOJI, fontSize: size, lineHeight: 1.15, ...style }}>{e}</div>
 );
 
-const Fondo: React.FC<{ n: number; emojis: string[] }> = ({ n, emojis }) => {
+const FONDOS = [FONDO,
+  [["#0f766e", "#042f2e"], ["#4338ca", "#1e1b4b"], ["#b45309", "#451a03"], ["#be123c", "#4c0519"], ["#15803d", "#052e16"], ["#1d4ed8", "#0f172a"]],
+  [["#334155", "#020617"], ["#a21caf", "#3b0764"], ["#0369a1", "#082f49"], ["#9f1239", "#3f0617"], ["#4d7c0f", "#1a2e05"], ["#6d28d9", "#1e0b4b"]]];
+const Fondo: React.FC<{ n: number; emojis: string[]; estilo?: number }> = ({ n, emojis, estilo = 0 }) => {
   const f = useCurrentFrame();
-  const [c1, c2] = FONDO[n % FONDO.length];
+  const [c1, c2] = FONDOS[estilo % 3][n % 6];
   return (
     <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 35%, ${c1} 0%, ${c2} 115%)` }}>
       {Array.from({ length: 16 }).map((_, i) => {
@@ -160,7 +163,7 @@ const RondaV: React.FC<{ d: Datos; i: number; t: T }> = ({ d, i, t }) => {
   const tam = r.emojis.length > 3 ? 170 : r.emojis.length > 2 ? 210 : 300;
   return (
     <AbsoluteFill>
-      <Fondo n={i} emojis={r.emojis} />
+      <Fondo n={i} emojis={r.emojis} estilo={d.receta.estilo} />
       <Barra i={i} total={d.receta.rondas.length} f={f} />
       <Texto size={58} borde={7} style={{ position: "absolute", top: 262, width: 1080 }}>¿QUÉ {d.receta.tema.toUpperCase()} ES?</Texto>
       <div style={{ position: "absolute", left: 50, top: 370, width: 980, height: 490, borderRadius: 48, background: "linear-gradient(180deg,#fff,#eef2ff)", border: `9px solid ${TINTA}`, boxShadow: `0 14px 0 ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", gap: 30, transform: `scale(${0.6 + 0.4 * panel})` }}>
@@ -176,9 +179,11 @@ const RondaV: React.FC<{ d: Datos; i: number; t: T }> = ({ d, i, t }) => {
           </div>
         </div>
       )}
-      {r.opciones.map((o, k) => <Opcion key={k} txt={o} i={k} f={f} t={t} buena={k === r.correcta} />)}
+      {d.receta.formato === "abierto" ? (
+        !rev && <Texto size={84} borde={8} style={{ position: "absolute", top: 1230, width: 1080 }}>¿Cuál es?<br /><span style={{ color: "#ffd23f", fontSize: 60 }}>Sin opciones</span></Texto>
+      ) : r.opciones.map((o, k) => <Opcion key={k} txt={o} i={k} f={f} t={t} buena={k === r.correcta} />)}
       <Cuenta f={f} t={t} />
-      <Confeti desde={t.revela} x={480} y={1220 + r.correcta * 142} />
+      <Confeti desde={t.revela} x={480} y={d.receta.formato === "abierto" ? 1000 : 1220 + r.correcta * 142} />
       <Sequence durationInFrames={s(0.3)}><Audio src={staticFile(`${d.carpeta}/pop.wav`)} volume={0.6} /></Sequence>
       <Sequence from={t.q}><Audio src={staticFile(`${d.carpeta}/q${i + 1}.mp3`)} /></Sequence>
       {[0, 1, 2].map((k) => <Sequence key={k} from={t.cuenta + k * FPS} durationInFrames={s(0.3)}><Audio src={staticFile(`${d.carpeta}/tic.wav`)} volume={0.8} /></Sequence>)}
@@ -202,7 +207,7 @@ const Inicio: React.FC<{ d: Datos }> = ({ d }) => {
   const todos = d.receta.rondas.flatMap((r) => r.emojis);
   return (
     <AbsoluteFill>
-      <Fondo n={0} emojis={todos} />
+      <Fondo n={0} emojis={todos} estilo={d.receta.estilo} />
       <div style={{ position: "absolute", top: 150, width: 1080, display: "flex", justifyContent: "center", transform: `scale(${spring({ frame: f, fps: FPS, config: { damping: 10 } })})` }}><Logo t={1.5} /></div>
       <div style={{ position: "absolute", top: 380, width: 1080 }}>
         <Texto size={110} borde={10}>ADIVINA {d.receta.tema === "país" ? "EL" : "LA"}<br />{d.receta.tema.toUpperCase()}</Texto>
@@ -212,7 +217,7 @@ const Inicio: React.FC<{ d: Datos }> = ({ d }) => {
         {d.receta.rondas[0].emojis.map((e, k) => <Emo key={k} e={e} size={260} style={{ transform: `scale(${spring({ frame: f - 2 - k * 5, fps: FPS, config: { damping: 8 } })}) rotate(${Math.sin(f / 8 + k) * 8}deg)` }} />)}
       </div>
       <div style={{ position: "absolute", top: 1240, width: 1080, display: "flex", justifyContent: "center", transform: `scale(${spring({ frame: f - 10, fps: FPS, config: { damping: 8 } }) * (1 + 0.05 * Math.sin(f / 4))}) rotate(-3deg)` }}>
-        <div style={{ background: "#ff3b5c", border: `8px solid ${TINTA}`, borderRadius: 30, padding: "10px 40px", boxShadow: `0 10px 0 ${TINTA}` }}><Texto size={58} borde={5}>¿Llegas a la 6?</Texto></div>
+        <div style={{ background: "#ff3b5c", border: `8px solid ${TINTA}`, borderRadius: 30, padding: "10px 40px", boxShadow: `0 10px 0 ${TINTA}` }}><Texto size={58} borde={5}>{d.receta.gancho || "¿Llegas a la 6?"}</Texto></div>
       </div>
       <Muneco x={890} y={1780} t={0.55} pose={POSES.saluda} habla={f < s(d.intro)} />
       <Audio src={staticFile(`${d.carpeta}/intro.mp3`)} />
@@ -225,7 +230,7 @@ const Final: React.FC<{ d: Datos }> = ({ d }) => {
   const rs = d.receta.rondas;
   return (
     <AbsoluteFill>
-      <Fondo n={5} emojis={rs.flatMap((r) => r.emojis)} />
+      <Fondo n={5} emojis={rs.flatMap((r) => r.emojis)} estilo={d.receta.estilo} />
       <Texto size={104} borde={9} style={{ position: "absolute", top: 130, width: 1080 }}>¿Cuántas<br />acertaste?</Texto>
       <div style={{ position: "absolute", top: 440, left: 90, width: 900, display: "flex", flexDirection: "column", gap: 14 }}>
         {rs.map((r, i) => (
