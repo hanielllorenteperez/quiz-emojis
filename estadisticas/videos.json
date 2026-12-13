@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T09:37:58Z",
+ "leido": "2026-12-13T13:50:52Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 3,
   "suscriptores_ocultos": false,
   "vistas": 0,
-  "videos": 2
+  "videos": 3
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -19,7 +19,7 @@
   "0c-jrJRDhwM": {
    "titulo": "☕🦋💐 ¿Qué país es? Solo el 10% acierta las 6 #shorts",
    "visible": "public",
-   "vistas": 1060,
+   "vistas": 1066,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -34,8 +34,8 @@
   },
   "C9kC6Hlqi8Y": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
