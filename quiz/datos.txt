@@ -1,0 +1,350 @@
+# Dato curioso (se oye y se lee tras la respuesta): nombre exacto | dato
+España|España es uno de los países con más olivos del mundo.
+Italia|Italia tiene el volcán Etna, muy activo.
+Francia|Francia es uno de los países más visitados del mundo.
+Japón|Japón está formado por miles de islas.
+México|México es uno de los orígenes del chocolate.
+China|La Gran Muralla China mide miles de kilómetros.
+Argentina|En Argentina está el Aconcagua, el pico más alto de América.
+Estados Unidos|La bandera de Estados Unidos tiene cincuenta estrellas.
+Egipto|En Egipto está la Gran Pirámide de Guiza.
+Australia|En Australia hay más canguros que personas.
+Reino Unido|El Reino Unido reúne cuatro naciones.
+Alemania|Alemania tiene frontera con nueve países.
+Brasil|Brasil es el país más grande de Sudamérica.
+India|El ajedrez nació en la India.
+Canadá|Canadá tiene la costa más larga del mundo.
+Rusia|Rusia es el país más grande del mundo.
+Países Bajos|Parte de Países Bajos está bajo el nivel del mar.
+Grecia|Grecia tiene miles de islas.
+Suiza|Suiza tiene cuatro idiomas nacionales.
+Perú|En Perú está Machu Picchu.
+Colombia|Colombia tiene costa en dos océanos.
+Cuba|Cuba es la isla más grande del Caribe.
+Jamaica|Jamaica es la cuna del reggae.
+Kenia|En Kenia viven famosos corredores de fondo.
+Sudáfrica|Sudáfrica tiene tres capitales.
+Marruecos|En Marruecos está la ciudad azul de Chauen.
+Turquía|Turquía está entre Europa y Asia.
+Tailandia|Tailandia significa algo así como tierra de los libres.
+Corea del Sur|El alfabeto coreano se creó en el siglo quince.
+Arabia Saudita|Arabia Saudita casi no tiene ríos permanentes.
+Noruega|Noruega es famosa por sus fiordos.
+Suecia|En Suecia se entregan casi todos los premios Nobel.
+Dinamarca|El juguete Lego nació en Dinamarca.
+Portugal|Portugal es el mayor productor de corcho.
+Irlanda|El arpa es un símbolo de Irlanda.
+Austria|En Austria nació Mozart.
+Bélgica|Bélgica es famosa por su chocolate.
+Polonia|En Polonia nació Marie Curie.
+Chile|Chile tiene el desierto de Atacama, muy seco.
+Venezuela|En Venezuela está el salto Ángel, la cascada más alta.
+Ecuador|Ecuador tiene las islas Galápagos.
+Uruguay|Uruguay ganó el primer mundial de fútbol.
+Paraguay|Paraguay tiene dos idiomas oficiales: español y guaraní.
+Bolivia|En Bolivia está el salar de Uyuni.
+Panamá|El canal de Panamá une dos océanos.
+Costa Rica|Costa Rica no tiene ejército.
+Guatemala|En Guatemala están las ruinas mayas de Tikal.
+Nepal|La bandera de Nepal no es rectangular.
+Indonesia|Indonesia tiene más de diecisiete mil islas.
+Filipinas|Filipinas tiene más de siete mil islas.
+Vietnam|Vietnam es uno de los mayores productores de café.
+Islandia|Islandia tiene volcanes y glaciares.
+Finlandia|A Finlandia la llaman el país de los mil lagos.
+Ucrania|En la bandera de Ucrania hay cielo azul y trigo amarillo.
+Rumanía|El castillo de Bran, en Rumanía, se asocia a Drácula.
+Hungría|El cubo de Rubik se inventó en Hungría.
+República Checa|En la República Checa está el famoso puente de Carlos.
+Croacia|La corbata tiene su origen en Croacia.
+Israel|En Israel está el mar Muerto, compartido con Jordania.
+Emiratos Árabes|En Emiratos está el Burj Khalifa, el edificio más alto.
+Catar|Catar organizó el mundial de fútbol de 2022.
+Pakistán|En Pakistán está el K2, la segunda montaña más alta.
+Irán|A Irán antes se le conocía como Persia.
+Etiopía|El café tiene su origen en Etiopía.
+Nigeria|Nigeria es el país más poblado de África.
+Senegal|En Senegal está el punto más occidental del África continental.
+Ghana|Ghana es un gran productor de cacao.
+Tanzania|En Tanzania está el Kilimanjaro.
+Madagascar|En Madagascar viven los lémures.
+Nueva Zelanda|En Nueva Zelanda hay muchas más ovejas que personas.
+Mongolia|Mongolia es el país soberano con menor densidad de población.
+Camboya|El templo de Angkor Wat sale en la bandera de Camboya.
+Malasia|Las torres Petronas están en Malasia.
+Singapur|Singapur es una ciudad y un país a la vez.
+República Dominicana|La bandera dominicana lleva una Biblia en su escudo.
+Puerto Rico|En Puerto Rico nació la piña colada.
+Honduras|Honduras tiene las ruinas mayas de Copán.
+El Salvador|El Salvador es el país más pequeño de Centroamérica continental.
+Nicaragua|Nicaragua tiene el lago más grande de Centroamérica.
+Haití|Haití comparte isla con República Dominicana.
+Mónaco|Mónaco es el segundo país más pequeño del mundo.
+Ciudad del Vaticano|El Vaticano es el país más pequeño del mundo.
+Luxemburgo|Luxemburgo es un gran ducado.
+Malta|Malta tiene templos más antiguos que las pirámides.
+Chipre|La bandera de Chipre lleva el mapa de la isla.
+Albania|La bandera de Albania tiene un águila de dos cabezas.
+Serbia|Serbia no tiene salida al mar.
+Bulgaria|En Bulgaria, mover la cabeza arriba y abajo puede significar no.
+Líbano|La bandera del Líbano lleva un cedro.
+Jordania|En Jordania está la ciudad de Petra.
+Irak|Irak está en la antigua Mesopotamia.
+Afganistán|Afganistán no tiene salida al mar.
+Sri Lanka|El té de Ceilán viene de Sri Lanka.
+Maldivas|Maldivas es el país más bajo del mundo.
+El rey león|La historia recuerda a Hamlet, de Shakespeare.
+Titanic|Ganó once premios Óscar.
+Toy Story|Fue el primer largometraje hecho por ordenador.
+Spider-Man|El personaje apareció en cómic en 1962.
+Batman|Batman apareció en cómic en 1939.
+Harry Potter|Los libros los escribió J. K. Rowling.
+Frozen|Se inspira en el cuento La reina de las nieves.
+Buscando a Nemo|Nemo es un pez payaso.
+Jurassic Park|Está basada en una novela de Michael Crichton.
+Los Cazafantasmas|Se estrenó en 1984.
+Kung Fu Panda|El panda protagonista se llama Po.
+Shrek|Ganó el primer Óscar a mejor película animada.
+Los Minions|Los Minions hablan una mezcla de idiomas.
+Monsters, Inc.|La ciudad obtiene energía de los gritos.
+Ratatouille|La rata protagonista se llama Remy.
+Up|La casa vuela con miles de globos.
+La sirenita|Se basa en un cuento de Andersen.
+Aladdín|El genio en inglés tiene la voz de Robin Williams.
+La bella y la bestia|Fue la primera animada nominada a mejor película.
+Cars|El protagonista es Rayo McQueen.
+WALL-E|WALL-E es un robot que limpia la Tierra.
+Dumbo|Dumbo vuela gracias a sus orejas.
+Tarzán|El personaje lo creó Edgar Rice Burroughs.
+Blancanieves|Fue el primer largometraje animado de Disney.
+La Cenicienta|El hechizo termina a medianoche.
+101 dálmatas|La villana se llama Cruella de Vil.
+Los Increíbles|El bebé de la familia se llama Jack-Jack.
+Intensamente|Las emociones viven dentro de la mente de Riley.
+Coco|Se inspira en el Día de Muertos mexicano.
+Cómo entrenar a tu dragón|El dragón se llama Chimuelo en Latinoamérica.
+King Kong|La primera versión es de 1933.
+Tiburón|La dirigió Steven Spielberg.
+E.T.|La dirigió Steven Spielberg.
+Mi pobre angelito|El niño protagonista se llama Kevin.
+Matrix|El protagonista elige la pastilla roja.
+Volver al futuro|La máquina del tiempo es un coche DeLorean.
+Rocky|Sylvester Stallone escribió el guion.
+El señor de los anillos|Se rodó en Nueva Zelanda.
+Piratas del Caribe|Se inspira en una atracción de Disney.
+It|Está basada en una novela de Stephen King.
+Terminator|La dirigió James Cameron.
+Bee Movie|La abeja protagonista se llama Barry.
+Madagascar|El león protagonista se llama Alex.
+Happy Feet|Trata de un pingüino que baila claqué.
+La era del hielo|La ardilla persigue siempre una bellota.
+Rápidos y furiosos|La primera se estrenó en 2001.
+Forrest Gump|Ganó seis premios Óscar.
+Interestelar|La dirigió Christopher Nolan.
+Misión rescate|El astronauta cultiva patatas en Marte.
+El mago de Oz|Dorothy lleva zapatos rojos.
+Charlie y la fábrica de chocolate|Está basada en un libro de Roald Dahl.
+El joven manos de tijera|La dirigió Tim Burton.
+El lobo de Wall Street|La dirigió Martin Scorsese.
+El diablo viste a la moda|Meryl Streep interpreta a la jefa.
+Una aventura extraordinaria|El tigre se llama Richard Parker.
+Náufrago|El amigo del protagonista es un balón llamado Wilson.
+El origen|Trata de entrar en los sueños.
+Un lugar en silencio|Los monstruos cazan por el sonido.
+Gladiador|Ganó el Óscar a mejor película.
+El club de la pelea|La primera regla es no hablar del club.
+El pianista|La dirigió Roman Polanski.
+Pinocho|A Pinocho le crece la nariz al mentir.
+Sonic|Sonic es un erizo azul.
+Super Mario Bros.|Mario nació como personaje de videojuego.
+Las Tortugas Ninja|Llevan nombres de artistas del Renacimiento.
+Thor|Se inspira en el dios nórdico del trueno.
+Capitán América|Su escudo es casi indestructible.
+Ant-Man|Puede encogerse hasta el tamaño de un insecto.
+Spider-Verse|Ganó el Óscar a mejor película animada.
+Pantera Negra|El país ficticio se llama Wakanda.
+Aquaman|Puede comunicarse con la vida marina.
+Mujer Maravilla|Usa un lazo de la verdad.
+El gato con botas|El personaje viene de un cuento clásico.
+Zootopia|La protagonista es una coneja policía.
+Bolt|El perro cree tener superpoderes.
+Sing|Un koala organiza un concurso de canto.
+La vida secreta de tus mascotas|El perro protagonista se llama Max.
+Moana|El océano ayuda a la protagonista.
+Elementos|Los protagonistas son de fuego y de agua.
+Soul|Ganó el Óscar a mejor película animada.
+Un gran dinosaurio|El dinosaurio protagonista se llama Arlo.
+Buscando a Dory|Dory es un pez cirujano azul.
+El expreso polar|Se hizo con captura de movimiento.
+El extraño mundo de Jack|Está hecha con animación fotograma a fotograma.
+El cadáver de la novia|Está hecha con animación fotograma a fotograma.
+Coraline|La puerta secreta lleva a otro mundo.
+Pollitos en fuga|Está hecha con figuras de plastilina.
+La guerra de las galaxias|La creó George Lucas.
+El sexto sentido|El niño dice que ve gente muerta.
+Los pájaros|La dirigió Alfred Hitchcock.
+Psicosis|La dirigió Alfred Hitchcock.
+Estación zombie|Es una película de Corea del Sur.
+Jurassic World|El parque por fin abre al público.
+Tornado|Trata de cazadores de tormentas.
+Pompeya|La ciudad quedó sepultada por el Vesubio.
+El curioso caso de Benjamin Button|El protagonista envejece al revés.
+El show de Truman|Truman no sabe que vive en un programa.
+El padrino|Está basada en una novela de Mario Puzo.
+Deadpool|Suele hablarle directamente al público.
+Crepúsculo|Está basada en libros de Stephenie Meyer.
+Los juegos del hambre|La protagonista se llama Katniss.
+Maze Runner|Los chicos viven rodeados por un laberinto.
+High School Musical|Se estrenó en televisión en 2006.
+Barbie|La muñeca salió a la venta en 1959.
+Oppenheimer|Trata del creador de la bomba atómica.
+Transformers|Los robots se convierten en vehículos.
+John Wick|El protagonista lo interpreta Keanu Reeves.
+Siempre a tu lado|Se basa en el perro japonés Hachiko.
+Casper|Casper es un fantasma amistoso.
+Cruella|Cuenta los inicios de la villana de dálmatas.
+Kung Fu Panda 2|El villano es un pavo real.
+Speed Racer|Se basa en una serie japonesa.
+Mufasa|Cuenta los orígenes del padre de Simba.
+Frozen 2|Elsa sigue una voz misteriosa.
+Big Hero 6|El robot inflable se llama Baymax.
+Valiente|La protagonista, Mérida, es experta con el arco.
+La princesa y el sapo|La historia ocurre en Nueva Orleans.
+Enredados|Se basa en el cuento de Rapunzel.
+Moana 2|Moana vuelve a navegar por el océano.
+Luca|La historia ocurre en la costa italiana.
+Red|La niña se convierte en un panda rojo.
+Lightyear|Cuenta la película que inspiró al juguete Buzz.
+Wish|La hizo Disney por sus cien años.
+Raya y el último dragón|Se inspira en el sudeste asiático.
+Sing 2|El grupo quiere triunfar en una gran ciudad.
+Los Superpets|El protagonista es el perro de Superman.
+El monstruo marino|Una niña se cuela en un barco cazador.
+El mundo perdido|Es la secuela de Jurassic Park.
+Señales|Aparecen círculos en los campos de cultivo.
+Guerra mundial Z|La protagoniza Brad Pitt.
+Spider-Man: de regreso a casa|La protagoniza Tom Holland.
+El caballero de la noche|Heath Ledger ganó un Óscar como el Joker.
+Thor: Ragnarok|La dirigió Taika Waititi.
+Avengers: Infinity War|El villano Thanos busca seis gemas.
+Hulk|Bruce Banner se vuelve verde al enfadarse.
+Iron Man|Fue la primera película del universo de Marvel.
+Ant-Man y la Avispa|La Avispa puede volar.
+Guardianes de la galaxia|Groot casi solo dice su nombre.
+Joker|Joaquin Phoenix ganó el Óscar.
+Flash|Es uno de los héroes más veloces.
+Doctor Strange|Antes de ser mago era cirujano.
+Misión imposible|La protagoniza Tom Cruise.
+James Bond|Su número de agente es el 007.
+Ford contra Ferrari|Se centra en la carrera de Le Mans.
+Karate Kid|El maestro se llama señor Miyagi.
+Fiebre del sábado por la noche|La protagoniza John Travolta.
+La La Land|Es un musical ambientado en Los Ángeles.
+Sharknado|Un tornado lanza tiburones.
+Paddington|El osito viene de Perú.
+Caperucita Roja|Es un cuento popular muy antiguo.
+Elf|El protagonista se crió con duendes.
+El Grinch|Lo creó el autor Doctor Seuss.
+Halloween|El asesino se llama Michael Myers.
+El aro|Es una versión de una película japonesa.
+It: capítulo dos|Los niños vuelven siendo adultos.
+Annabelle|Se inspira en una muñeca de trapo.
+El proyecto de la bruja de Blair|Popularizó el estilo de cámara en mano.
+Wicked|Cuenta la historia de la bruja de Oz.
+Wonka|Cuenta la juventud del chocolatero.
+El planeta de los simios|Está basada en una novela francesa.
+RoboCop|La historia ocurre en Detroit.
+Frankenstein|La novela la escribió Mary Shelley.
+Drácula|La novela la escribió Bram Stoker.
+La momia|La historia ocurre en Egipto.
+Los Goonies|Los chicos buscan un tesoro pirata.
+La cámara secreta|Es la segunda historia de Harry Potter.
+Marley y yo|Marley es un labrador muy travieso.
+Liberen a Willy|Willy es una orca.
+Duna|Está basada en una novela de Frank Herbert.
+Jurassic Park 3|Aparece el enorme espinosaurio.
+Ready Player One|La dirigió Steven Spielberg.
+Emoji: la película|La historia ocurre dentro de un teléfono.
+Los Simpson|Se emite desde 1989.
+Bob Esponja|Vive en una piña bajo el mar.
+Tom y Jerry|Los dibujos nacieron en 1940.
+Peppa Pig|Es una serie británica.
+Paw Patrol|El líder del equipo es un niño llamado Ryder.
+Scooby-Doo|Scooby es un gran danés.
+La casa de papel|Los atracadores usan nombres de ciudades.
+El juego del calamar|Es una serie de Corea del Sur.
+Stranger Things|La historia empieza en los años ochenta.
+Juego de tronos|Se basa en libros de George R. R. Martin.
+Friends|Se emitió durante diez temporadas.
+The Walking Dead|Empezó como un cómic.
+Breaking Bad|El protagonista es profesor de química.
+Merlina|Es la hija de la familia Addams.
+Dr. House|El médico camina con bastón.
+BoJack Horseman|El protagonista es un caballo actor.
+Dragon Ball|La creó Akira Toriyama.
+Naruto|Naruto sueña con ser Hokage.
+One Piece|La creó Eiichiro Oda.
+Pokémon|Pikachu es de tipo eléctrico.
+Demon Slayer|Tanjiro quiere salvar a su hermana.
+Prison Break|Un hermano entra en prisión para sacar al otro.
+Perdidos|Todo empieza con un avión estrellado.
+The Crown|Trata sobre la reina Isabel II.
+Sherlock|El detective lo creó Arthur Conan Doyle.
+Grey's Anatomy|Ocurre en un hospital de Seattle.
+Star Trek|La nave se llama Enterprise.
+La familia Addams|Tienen una mano que se mueve sola.
+Vikingos|El protagonista es Ragnar Lothbrok.
+Westworld|Ocurre en un parque con androides.
+Black Mirror|Cada capítulo cuenta una historia distinta.
+The Witcher|Se basa en libros de un autor polaco.
+The Office|La versión original es británica.
+Chernobyl|Trata del accidente nuclear de 1986.
+The Bear|Ocurre en la cocina de un restaurante.
+The Last of Us|Se basa en un videojuego.
+The Boys|Los superhéroes aquí no son tan buenos.
+Dark|Es una serie alemana.
+Narcos|Sus primeras temporadas tratan sobre Pablo Escobar.
+The Good Doctor|El protagonista es un cirujano con autismo.
+Rick y Morty|Rick es el abuelo de Morty.
+La isla de Gilligan|Unos náufragos viven en una isla.
+Hora de aventura|Los protagonistas son Finn y Jake.
+Alvin y las ardillas|Son tres ardillas cantantes.
+Escandalosos|Son tres osos hermanos.
+Las chicas superpoderosas|Nacieron con la sustancia X.
+El laboratorio de Dexter|La hermana de Dexter se llama Dee Dee.
+Patoaventuras|El tío rico es Rico McPato.
+Miraculous Ladybug|La historia ocurre en París.
+Supercampeones|Es un anime japonés de fútbol.
+Danny Phantom|El protagonista es mitad fantasma.
+Sabrina|Su gato se llama Salem.
+Modern Family|Imita el formato de un documental.
+The Big Bang Theory|Sheldon tiene su propio sitio en el sofá.
+Cómo conocí a tu madre|Un padre cuenta la historia a sus hijos.
+Monk|El detective tiene muchas manías.
+Better Call Saul|Es una precuela de Breaking Bad.
+La casa del dragón|Es una precuela de Juego de tronos.
+Los anillos de poder|Ocurre antes de El señor de los anillos.
+The Mandalorian|Pertenece al universo de Star Wars.
+Élite|Es una serie española.
+Hell's Kitchen|La presenta el chef Gordon Ramsay.
+Diarios de vampiros|Los hermanos se llaman Stefan y Damon.
+Teen Wolf|El protagonista es un hombre lobo adolescente.
+Hannah Montana|La protagoniza Miley Cyrus.
+Los hechiceros de Waverly Place|La protagoniza Selena Gomez.
+Zack y Cody|Son gemelos que viven en un hotel.
+Violetta|Es una serie argentina.
+Dora la exploradora|Su amigo el mono se llama Botas.
+Los Muppets|Los creó Jim Henson.
+Bluey|Es una serie australiana.
+Brooklyn Nine-Nine|Es una comedia sobre policías.
+The Resident|Es un drama de médicos.
+Dexter|Trabaja analizando manchas de sangre.
+Ozark|La familia blanquea dinero.
+Outlander|La protagonista viaja en el tiempo.
+Gambito de dama|La protagonista es un prodigio del ajedrez.
+Yellowstone|La protagoniza Kevin Costner.
+Succession|La familia pelea por un imperio de medios.
+Estamos muertos|Es una serie coreana de zombis.
+Gossip Girl|La narradora publica chismes en un blog.
+Suits|El protagonista no estudió Derecho.
+Los expedientes secretos X|Los agentes se llaman Mulder y Scully.

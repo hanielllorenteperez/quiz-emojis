@@ -16,10 +16,10 @@ const NIVELES = ["FÁCIL", "FÁCIL+", "MEDIO", "DIFÍCIL", "EXPERTO", "IMPOSIBLE
 const COLOR = ["#22c55e", "#14b8a6", "#f59e0b", "#f97316", "#ef4444", "#a21caf"];
 const FONDO = [["#7c3aed", "#2e1065"], ["#db2777", "#500724"], ["#2563eb", "#0b1f5c"], ["#ea580c", "#5a1c05"], ["#dc2626", "#4c0519"], ["#9b1fc4", "#1e0536"]];
 
-type Ronda = { emojis: string[]; opciones: string[]; correcta: number };
+type Ronda = { emojis: string[]; opciones: string[]; correcta: number; dato?: string };
 type Datos = {
-  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; gancho?: string; estilo?: number };
-  carpeta: string; intro: number; outro: number; rondas: { q: number; a: number }[];
+  receta: { tema: string; musica: string; rondas: Ronda[]; formato?: string; gancho?: string; estilo?: number; vol?: number };
+  carpeta: string; intro: number; outro: number; rondas: { q: number; a: number; d?: number }[];
 };
 
 const tiempos = (d: Datos) => {
@@ -31,9 +31,10 @@ const tiempos = (d: Datos) => {
     const cuenta = q + s(Math.max(o.q + 0.1, 1.2));
     const revela = cuenta + s(3);
     const voz = revela + s(0.25);
-    const dura = voz + s(Math.max(o.a + 0.6, 1.7));
+    const dato = voz + s(Math.max(o.a + 0.3, 1.1)); // dato curioso
+    const dura = o.d ? dato + s(o.d + 0.7) : voz + s(Math.max(o.a + 0.6, 1.7));
     t += dura;
-    return { de, q, cuenta, revela, voz, dura };
+    return { de, q, cuenta, revela, voz, dato, dura };
   });
   const outro = { de: t, dura: s(d.outro + 1.6) };
   return { intro, r, outro, total: t + outro.dura };
@@ -182,6 +183,13 @@ const RondaV: React.FC<{ d: Datos; i: number; t: T }> = ({ d, i, t }) => {
       {d.receta.formato === "abierto" ? (
         !rev && <Texto size={84} borde={8} style={{ position: "absolute", top: 1230, width: 1080 }}>¿Cuál es?<br /><span style={{ color: "#ffd23f", fontSize: 60 }}>Sin opciones</span></Texto>
       ) : r.opciones.map((o, k) => <Opcion key={k} txt={o} i={k} f={f} t={t} buena={k === r.correcta} />)}
+      {r.dato && d.rondas[i].d && f >= t.dato ? (
+        <div style={{ position: "absolute", left: 60, top: 1155, width: 960, height: 430, background: "#fff", border: `8px solid ${TINTA}`, borderRadius: 40, boxShadow: `0 12px 0 ${TINTA}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 22, padding: "0 44px", boxSizing: "border-box", transform: `scale(${spring({ frame: f - t.dato, fps: FPS, config: { damping: 12 } })})` }}>
+          <Texto size={cabe(r.opciones[r.correcta], 66, 820)} color="#16a34a">{r.opciones[r.correcta]}</Texto>
+          <Texto size={52} color={TINTA} style={{ lineHeight: 1.2 }}>{r.dato}</Texto>
+        </div>
+      ) : null}
+      {r.dato && d.rondas[i].d ? <Sequence from={t.dato}><Audio src={staticFile(`${d.carpeta}/d${i + 1}.mp3`)} /></Sequence> : null}
       <Cuenta f={f} t={t} />
       <Confeti desde={t.revela} x={480} y={d.receta.formato === "abierto" ? 1000 : 1220 + r.correcta * 142} />
       <Sequence durationInFrames={s(0.3)}><Audio src={staticFile(`${d.carpeta}/pop.wav`)} volume={0.6} /></Sequence>
@@ -259,7 +267,7 @@ const Video: React.FC<{ d: Datos }> = ({ d }) => {
       {t.r.map((o, i) => <Sequence key={i} from={o.de} durationInFrames={o.dura}><RondaV d={d} i={i} t={o} /></Sequence>)}
       <Sequence from={t.outro.de} durationInFrames={t.outro.dura}><Final d={d} /></Sequence>
       {bordes.map((b, k) => <Sequence key={k} from={Math.max(0, b - 4)} durationInFrames={s(0.4)}><Audio src={staticFile(`${d.carpeta}/whoosh.wav`)} volume={0.6} /></Sequence>)}
-      <Audio loop src={staticFile(`quiz/${d.receta.musica}`)} volume={0.09} />
+      <Audio loop src={staticFile(`quiz/${d.receta.musica}`)} volume={0.09 * (d.receta.vol ?? 1)} />
     </AbsoluteFill>
   );
 };

@@ -15,7 +15,16 @@ AQUI = Path(__file__).resolve().parent
 ESTADO = AQUI / "estado-bot.json"
 HOY = AQUI / "hoy"
 TEMAS = {"película": "peliculas.txt", "país": "paises.txt", "serie": "series.txt"}
-MUSICA = ("monkeys-spinning-monkeys.mp3", "Monkeys Spinning Monkeys")
+# varias pistas por turno (13/12): la misma música en todos los vídeos cuenta como contenido repetitivo
+# (archivo, nombre para el crédito, volumen para que suenen igual)
+MUSICAS = [
+    ("monkeys-spinning-monkeys.mp3", "Monkeys Spinning Monkeys", 1.0),
+    ("gracia--mischief-maker.mp3", "Mischief Maker", 0.5),
+    ("sneaky-snitch.mp3", "Sneaky Snitch", 0.88),
+    ("investigations.mp3", "Investigations", 1.14),
+]
+DATOS = dict(l.strip().split("|", 1) for l in (AQUI / "datos.txt").read_text(encoding="utf-8").splitlines()
+             if "|" in l and not l.startswith("#"))
 DIFICULTADES = [1, 1, 2, 3, 4, 5]
 PREGUNTAS = [["Esta es fácil."], ["¿Y esta?", "Otra sencilla."], ["Nivel medio.", "¿Y esta otra?"],
              ["Ahora se pone difícil.", "Piénsalo bien."], ["Solo para expertos.", "¿Te la sabes?"], ["¡La imposible!"]]
@@ -68,7 +77,7 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
         falsas = rnd.sample([x["nombre"] for x in cosas if x["nombre"] != c["nombre"] and abs(x["dif"] - c["dif"]) <= 1], 2)
         ops = falsas + [c["nombre"]]
         rnd.shuffle(ops)
-        rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"],
+        rondas.append({"emojis": c["emojis"], "opciones": ops, "correcta": ops.index(c["nombre"]), "pais": c["nombre"], "dato": DATOS.get(c["nombre"], ""),
                        "pregunta": rnd.choice(PREGUNTAS[i]), "respuesta": f"¡{c['nombre']}!"})
     art = {"película": "la película", "país": "el país", "serie": "la serie"}[tema]
     plural = {"película": "películas", "país": "países", "serie": "series"}[tema]
@@ -114,11 +123,12 @@ def receta(tema, elegidos, cosas, rnd, previos, n):
     pregunta_abajo = rnd.choice(["¿Cuántas acertaste? 👇 Escríbelo en los comentarios.",
                                  "¿Cuál fue la más difícil? 👇 Cuéntamelo abajo.",
                                  "Deja tu puntuación del 0 al 6 👇"])
+    pista = MUSICAS[n % len(MUSICAS)]
     lista = "\n".join(f"{i + 1}. {''.join(c['emojis'])} → {c['nombre']}" for i, c in enumerate(elegidos))
     descripcion = (f"{pregunta_abajo}\n\nRespuestas:\n{lista}\n\n"
-                   f"#emojis #quiz #adivina #shorts\n\nMúsica: «{MUSICA[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.")
+                   f"#emojis #quiz #adivina #shorts\n\nMúsica: «{pista[1]}» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.")
     return {
-        "modo": tema, "tema": tema, "voz": "es-MX-JorgeNeural", "ritmo": "+8%", "musica": MUSICA[0],
+        "modo": tema, "tema": tema, "voz": "es-MX-JorgeNeural", "ritmo": "+8%", "musica": pista[0], "vol": pista[2],
         "intro": intro, "outro": outro, "formato": formato, "gancho": gancho, "estilo": n % 3, "rondas": rondas, "claves": [f"{tema}:{c['nombre']}" for c in elegidos],
         "youtube": {"titulo": titulo[:100], "descripcion": descripcion,
                     "etiquetas": ["adivina con emojis", "quiz de emojis", "emojis", "adivina " + art, "quiz", "trivia", "reto"]},
