@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-13T13:50:52Z",
+ "leido": "2026-12-14T01:50:11Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 3,
+  "suscriptores": 5,
   "suscriptores_ocultos": false,
-  "vistas": 0,
-  "videos": 3
+  "vistas": 1273,
+  "videos": 8
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -17,17 +17,17 @@
    "ultimos": []
   },
   "0c-jrJRDhwM": {
-   "titulo": "☕🦋💐 ¿Qué país es? Solo el 10% acierta las 6 #shorts",
+   "titulo": "☕🦋💐 ¿Qué país es? ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1066,
+   "vistas": 1124,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
   "0VPoaMZ4DSU": {
-   "titulo": "👨‍👩‍👧🦇⚰️ ¿Qué serie es? Solo el 10% acierta las 6 #shorts",
+   "titulo": "👨‍👩‍👧🦇⚰️ ¿Qué serie es? ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 211,
+   "vistas": 287,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -35,22 +35,32 @@
   "C9kC6Hlqi8Y": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
    "visible": "public",
-   "vistas": 7,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 924,
+   "likes": 8,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@sinkxk_0",
+     "texto": "Solo 3",
+     "likes": 0,
+     "fecha": "2026-12-13T14:31:23Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "wPCU-iLctIk": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 959,
+   "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
   "nuCu6J5yL4g": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -58,7 +68,7 @@
   },
   "01_TdvnIV4g": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -66,7 +76,7 @@
   },
   "xIO0kF5M18o": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -74,6 +84,54 @@
   },
   "gCYiQKELkDQ": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
+   "visible": "public",
+   "vistas": 35,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "i5zy9cfL7tI": {
+   "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "QKbtOOkNk4o": {
+   "titulo": "Piensa rápido: ¿qué país es 🏙️🦁🌳? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "OHUzRlIotiM": {
+   "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "39Ihyonnu5Y": {
+   "titulo": "Piensa rápido: ¿qué película es 🐔🏃🥧? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Z61kQFMno2U": {
+   "titulo": "🗼🥐🍷 Empieza fácil… y acaba en 🏰🍷💶 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "H3RI6oSQAAs": {
+   "titulo": "🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
