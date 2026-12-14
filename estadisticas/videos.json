@@ -1,10 +1,10 @@
 {
- "leido": "2026-12-14T01:50:11Z",
+ "leido": "2026-12-14T05:53:54Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 5,
+  "suscriptores": 6,
   "suscriptores_ocultos": false,
-  "vistas": 1273,
+  "vistas": 3191,
   "videos": 8
  },
  "videos": {
@@ -19,7 +19,7 @@
   "0c-jrJRDhwM": {
    "titulo": "☕🦋💐 ¿Qué país es? ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1124,
+   "vistas": 1132,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -35,7 +35,7 @@
   "C9kC6Hlqi8Y": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
    "visible": "public",
-   "vistas": 924,
+   "vistas": 938,
    "likes": 8,
    "comentarios": 1,
    "ultimos": [
@@ -53,7 +53,7 @@
   "wPCU-iLctIk": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
    "visible": "public",
-   "vistas": 959,
+   "vistas": 962,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -61,7 +61,7 @@
   "nuCu6J5yL4g": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -69,7 +69,7 @@
   "01_TdvnIV4g": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -77,7 +77,7 @@
   "xIO0kF5M18o": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -85,10 +85,20 @@
   "gCYiQKELkDQ": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 35,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 840,
+   "likes": 10,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@JaniceArianaColindresDubon",
+     "texto": "Acerte 5 casi 6 🎉",
+     "likes": 0,
+     "fecha": "2026-12-14T03:48:43Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "i5zy9cfL7tI": {
    "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
