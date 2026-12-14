@@ -26,3 +26,11 @@
 
 ### 2026-12-14 00:58 UTC · pedidos 2 · montados 2 · subida: no · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49188066513)
 - (nada subido)
+
+### 2026-12-14 01:35 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49191587150)
+- ¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts → https://youtube.com/shorts/i5zy9cfL7tI (público el 2026-12-14T13:00:00.000Z UTC)
+- Piensa rápido: ¿qué país es 🏙️🦁🌳? #shorts → https://youtube.com/shorts/QKbtOOkNk4o (público el 2026-12-14T15:30:00.000Z UTC)
+- Modo difícil 📺: adivina la serie sin ayuda #shorts → https://youtube.com/shorts/OHUzRlIotiM (público el 2026-12-14T18:00:00.000Z UTC)
+- Piensa rápido: ¿qué película es 🐔🏃🥧? #shorts → https://youtube.com/shorts/39Ihyonnu5Y (público el 2026-12-14T20:30:00.000Z UTC)
+- 🗼🥐🍷 Empieza fácil… y acaba en 🏰🍷💶 #shorts → https://youtube.com/shorts/Z61kQFMno2U (público el 2026-12-14T23:00:00.000Z UTC)
+- 🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/H3RI6oSQAAs (público el 2026-12-15T01:30:00.000Z UTC)
