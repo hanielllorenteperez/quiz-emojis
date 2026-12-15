@@ -34,3 +34,11 @@
 - Piensa rápido: ¿qué película es 🐔🏃🥧? #shorts → https://youtube.com/shorts/39Ihyonnu5Y (público el 2026-12-14T20:30:00.000Z UTC)
 - 🗼🥐🍷 Empieza fácil… y acaba en 🏰🍷💶 #shorts → https://youtube.com/shorts/Z61kQFMno2U (público el 2026-12-14T23:00:00.000Z UTC)
 - 🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/H3RI6oSQAAs (público el 2026-12-15T01:30:00.000Z UTC)
+
+### 2026-12-15 07:19 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49485272779)
+- Piensa rápido: ¿qué película es 🌌🪱🏜️? #shorts → https://youtube.com/shorts/XnRiIjQPUjM (público el 2026-12-15T13:00:00.000Z UTC)
+- 🌊🏰🐴 ¿Puedes con la última? 🌍 #shorts → https://youtube.com/shorts/9GSZmVGjdP8 (público el 2026-12-15T15:30:00.000Z UTC)
+- 6 series escondidas y ninguna pista 👻🔫🎒 #shorts → https://youtube.com/shorts/G0ZrA3nhwc8 (público el 2026-12-15T18:00:00.000Z UTC)
+- 👻🚫🔫 Tienes 3 segundos: adivina la película #shorts → https://youtube.com/shorts/3GXVheuRkvo (público el 2026-12-15T20:30:00.000Z UTC)
+- ¿Reconoces el país en 🥘💃🐂? 🌍 #shorts → https://youtube.com/shorts/OssINJtz22w (público el 2026-12-15T23:00:00.000Z UTC)
+- 🐛🐞🦗 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/AiHbSD1aLx4 (público el 2026-12-16T01:30:00.000Z UTC)
