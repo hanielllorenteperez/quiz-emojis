@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-14T20:44:02Z",
+ "leido": "2026-12-15T02:37:26Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 6,
   "suscriptores_ocultos": false,
   "vistas": 4437,
-  "videos": 12
+  "videos": 14
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -19,7 +19,7 @@
   "0c-jrJRDhwM": {
    "titulo": "☕🦋💐 ¿Qué país es? ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1152,
+   "vistas": 1158,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -35,7 +35,7 @@
   "C9kC6Hlqi8Y": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
    "visible": "public",
-   "vistas": 937,
+   "vistas": 941,
    "likes": 8,
    "comentarios": 2,
    "ultimos": [
@@ -53,7 +53,7 @@
   "wPCU-iLctIk": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
    "visible": "public",
-   "vistas": 959,
+   "vistas": 962,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -85,7 +85,7 @@
   "gCYiQKELkDQ": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1104,
+   "vistas": 1115,
    "likes": 9,
    "comentarios": 1,
    "ultimos": [
@@ -111,7 +111,7 @@
   "QKbtOOkNk4o": {
    "titulo": "Piensa rápido: ¿qué país es 🏙️🦁🌳? #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -119,7 +119,7 @@
   "OHUzRlIotiM": {
    "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -134,7 +134,7 @@
   },
   "Z61kQFMno2U": {
    "titulo": "🗼🥐🍷 Empieza fácil… y acaba en 🏰🍷💶 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -142,8 +142,8 @@
   },
   "H3RI6oSQAAs": {
    "titulo": "🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
