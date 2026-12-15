@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-15T02:37:26Z",
+ "leido": "2026-12-15T16:00:06Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 6,
+  "suscriptores": 13,
   "suscriptores_ocultos": false,
-  "vistas": 4437,
-  "videos": 14
+  "vistas": 4464,
+  "videos": 16
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -19,7 +19,7 @@
   "0c-jrJRDhwM": {
    "titulo": "☕🦋💐 ¿Qué país es? ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1158,
+   "vistas": 1163,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -35,7 +35,7 @@
   "C9kC6Hlqi8Y": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
    "visible": "public",
-   "vistas": 941,
+   "vistas": 944,
    "likes": 8,
    "comentarios": 2,
    "ultimos": [
@@ -53,41 +53,97 @@
   "wPCU-iLctIk": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
    "visible": "public",
-   "vistas": 962,
-   "likes": 8,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 1262,
+   "likes": 12,
+   "comentarios": 6,
+   "ultimos": [
+    {
+     "autor": "@AngelesBarrios-e3s",
+     "texto": "😂Dinamarca",
+     "likes": 0,
+     "fecha": "2026-12-15T11:10:51Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@AngelesBarrios-e3s",
+     "texto": "Colombia",
+     "likes": 0,
+     "fecha": "2026-12-15T11:09:17Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@AngelesBarrios-e3s",
+     "texto": "😊 República dominicana dominicana",
+     "likes": 0,
+     "fecha": "2026-12-15T11:08:27Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@AngelesBarrios-e3s",
+     "texto": "De Egipto",
+     "likes": 0,
+     "fecha": "2026-12-15T11:06:43Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@AngelesBarrios-e3s",
+     "texto": "Australia",
+     "likes": 0,
+     "fecha": "2026-12-15T11:05:02Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "nuCu6J5yL4g": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1,
-   "likes": 0,
+   "vistas": 238,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "01_TdvnIV4g": {
    "titulo": "Quiz de emojis: adivina la película 🎬 #shorts",
    "visible": "public",
-   "vistas": 2,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 172,
+   "likes": 6,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@Didac-d1s",
+     "texto": "",
+     "likes": 0,
+     "fecha": "2026-12-15T07:39:55Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "xIO0kF5M18o": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
    "visible": "public",
-   "vistas": 2,
-   "likes": 0,
+   "vistas": 414,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "gCYiQKELkDQ": {
    "titulo": "Adivina la serie con emojis 📺 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1115,
+   "vistas": 1331,
    "likes": 9,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@JaniceArianaColindresDubon",
@@ -95,55 +151,123 @@
      "likes": 0,
      "fecha": "2026-12-14T03:48:43Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡5/6, casi perfecto! 📺 La próxima seguro que caen las 6."
     }
    ]
   },
   "i5zy9cfL7tI": {
    "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 147,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "QKbtOOkNk4o": {
    "titulo": "Piensa rápido: ¿qué país es 🏙️🦁🌳? #shorts",
    "visible": "public",
-   "vistas": 2,
-   "likes": 0,
+   "vistas": 121,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "OHUzRlIotiM": {
    "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
    "visible": "public",
-   "vistas": 1,
-   "likes": 0,
+   "vistas": 278,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "39Ihyonnu5Y": {
    "titulo": "Piensa rápido: ¿qué película es 🐔🏃🥧? #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 109,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "Z61kQFMno2U": {
    "titulo": "🗼🥐🍷 Empieza fácil… y acaba en 🏰🍷💶 #shorts",
    "visible": "public",
+   "vistas": 631,
+   "likes": 7,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@SONIAREVERTERÓDENAS",
+     "texto": "Las hize todas bien",
+     "likes": 0,
+     "fecha": "2026-12-15T07:29:58Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡6/6, imparable! 🌍 Gracias por jugar."
+    }
+   ]
+  },
+  "H3RI6oSQAAs": {
+   "titulo": "🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts",
+   "visible": "public",
+   "vistas": 90,
+   "likes": 4,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "XnRiIjQPUjM": {
+   "titulo": "Piensa rápido: ¿qué película es 🌌🪱🏜️? #shorts",
+   "visible": "public",
+   "vistas": 32,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "9GSZmVGjdP8": {
+   "titulo": "🌊🏰🐴 ¿Puedes con la última? 🌍 #shorts",
+   "visible": "public",
+   "vistas": 30,
+   "likes": 0,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@EmanuelHernandez-f6x",
+     "texto": "🤔",
+     "likes": 0,
+     "fecha": "2026-12-15T15:55:33Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
+  },
+  "G0ZrA3nhwc8": {
+   "titulo": "6 series escondidas y ninguna pista 👻🔫🎒 #shorts",
+   "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
-  "H3RI6oSQAAs": {
-   "titulo": "🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts",
-   "visible": "public",
-   "vistas": 1,
+  "3GXVheuRkvo": {
+   "titulo": "👻🚫🔫 Tienes 3 segundos: adivina la película #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "OssINJtz22w": {
+   "titulo": "¿Reconoces el país en 🥘💃🐂? 🌍 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "AiHbSD1aLx4": {
+   "titulo": "🐛🐞🦗 Sin opciones: ¿qué serie es? 📺 #shorts",
+   "visible": "private",
+   "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
