@@ -1,8 +1,11 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "responder": [
-  {"id": "UgyigOUA9lCDXVSSiGh4AaABAg", "texto": "¡3 aciertos, buen comienzo! 🎬 Vuelve a intentarlo, seguro que la próxima superas tu marca."}
+  {"id": "UgyeEnID-My9ZoF-9j14AaABAg", "texto": "¡6/6, imparable! 🌍 Gracias por jugar."},
+  {"id": "UgxKjUe1HyF7wepFl7J4AaABAg", "texto": "¡5/6, casi perfecto! 📺 La próxima seguro que caen las 6."}
  ],
  "avisar": [],
- "ignorar": []
+ "ignorar": [
+  {"id": "UgzRRa7E4-NMZRsfi8N4AaABAg", "motivo": "Comentario sin texto"}
+ ]
 }
