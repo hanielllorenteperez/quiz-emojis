@@ -42,3 +42,9 @@
 - 👻🚫🔫 Tienes 3 segundos: adivina la película #shorts → https://youtube.com/shorts/3GXVheuRkvo (público el 2026-12-15T20:30:00.000Z UTC)
 - ¿Reconoces el país en 🥘💃🐂? 🌍 #shorts → https://youtube.com/shorts/OssINJtz22w (público el 2026-12-15T23:00:00.000Z UTC)
 - 🐛🐞🦗 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/AiHbSD1aLx4 (público el 2026-12-16T01:30:00.000Z UTC)
+
+### 2026-12-16 04:45 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49719270572)
+- 6 películas escondidas en emojis 🎬 #shorts → https://youtube.com/shorts/6PGqhjOIwdo (público el 2026-12-16T13:00:00.000Z UTC)
+- 🏔️🦙🧂 Esta es de nivel experto 🌍 #shorts → https://youtube.com/shorts/V5nWhZHpop8 (público el 2026-12-16T15:30:00.000Z UTC)
+- 🧙‍♀️🐈‍⬛👧 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/KohGDO5jiaQ (público el 2026-12-16T18:00:00.000Z UTC)
+- ¿Reconoces la película en 🦈🏖️🩸? 🎬 #shorts → https://youtube.com/shorts/Kx8EJn4H-oA (público el 2026-12-16T20:30:00.000Z UTC)
