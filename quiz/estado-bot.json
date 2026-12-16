@@ -1,8 +1,10 @@
 {
  "ciclo": 1,
  "usadas": [
+  "país:Arabia Saudita",
   "país:Argentina",
   "país:Australia",
+  "país:Austria",
   "país:Bolivia",
   "país:Bután",
   "país:Bélgica",
@@ -29,9 +31,11 @@
   "país:Japón",
   "país:Lituania",
   "país:Luxemburgo",
+  "país:Maldivas",
   "país:Mongolia",
   "país:México",
   "país:Paraguay",
+  "país:Reino Unido",
   "país:República Checa",
   "país:República Dominicana",
   "país:Rumanía",
@@ -122,6 +126,7 @@
   "serie:Narcos",
   "serie:Naruto",
   "serie:One Piece",
+  "serie:Outlander",
   "serie:Ozark",
   "serie:Paw Patrol",
   "serie:Peppa Pig",
@@ -130,6 +135,7 @@
   "serie:Scooby-Doo",
   "serie:Sherlock",
   "serie:Star Trek",
+  "serie:Suits",
   "serie:The Bear",
   "serie:The Boys",
   "serie:The Crown",
@@ -139,7 +145,9 @@
   "serie:The Office",
   "serie:The Resident",
   "serie:Tom y Jerry",
-  "serie:Vikingos"
+  "serie:Vikingos",
+  "serie:Westworld",
+  "serie:Élite"
  ],
  "shorts": [
   {
@@ -566,6 +574,40 @@
    "url": "https://youtube.com/shorts/Kx8EJn4H-oA",
    "modo": "programado",
    "publica": "2026-12-16T20:30:00.000Z"
+  },
+  {
+   "nombre": "e20261216-0742-1",
+   "fecha": "2026-12-16T07:47:46.000Z",
+   "tema": "país",
+   "palabras": [
+    "Japón",
+    "Argentina",
+    "Reino Unido",
+    "Maldivas",
+    "Arabia Saudita",
+    "Austria"
+   ],
+   "titulo": "6 países escondidos en emojis 🌍 #shorts",
+   "url": "https://youtube.com/shorts/X8yXqhOEsos",
+   "modo": "programado",
+   "publica": "2026-12-16T23:00:00.000Z"
+  },
+  {
+   "nombre": "e20261216-0742-2",
+   "fecha": "2026-12-16T07:47:49.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Paw Patrol",
+    "Dora la exploradora",
+    "Élite",
+    "Suits",
+    "Outlander",
+    "Westworld"
+   ],
+   "titulo": "¿Te atreves sin opciones? 🤠🤖🏜️ 📺 #shorts",
+   "url": "https://youtube.com/shorts/jYM4MU9Dj70",
+   "modo": "programado",
+   "publica": "2026-12-17T01:30:00.000Z"
   }
  ]
 }

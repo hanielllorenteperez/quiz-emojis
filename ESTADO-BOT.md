@@ -51,3 +51,7 @@
 
 ### 2026-12-16 06:01 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49730691259)
 - (nada subido)
+
+### 2026-12-16 07:47 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49746124053)
+- 6 países escondidos en emojis 🌍 #shorts → https://youtube.com/shorts/X8yXqhOEsos (público el 2026-12-16T23:00:00.000Z UTC)
+- ¿Te atreves sin opciones? 🤠🤖🏜️ 📺 #shorts → https://youtube.com/shorts/jYM4MU9Dj70 (público el 2026-12-17T01:30:00.000Z UTC)
