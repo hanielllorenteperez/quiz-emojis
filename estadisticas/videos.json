@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-16T11:55:14Z",
+ "leido": "2026-12-16T19:54:26Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 21,
+  "suscriptores": 25,
   "suscriptores_ocultos": false,
-  "vistas": 11282,
-  "videos": 20
+  "vistas": 16039,
+  "videos": 23
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -19,7 +19,7 @@
   "0c-jrJRDhwM": {
    "titulo": "☕🦋💐 ¿Qué país es? ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1175,
+   "vistas": 1176,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -53,9 +53,9 @@
   "wPCU-iLctIk": {
    "titulo": "Quiz de emojis: adivina el país 🌍 #shorts",
    "visible": "public",
-   "vistas": 1271,
+   "vistas": 1272,
    "likes": 12,
-   "comentarios": 6,
+   "comentarios": 8,
    "ultimos": [
     {
      "autor": "@AngelesBarrios-e3s",
@@ -63,8 +63,8 @@
      "likes": 0,
      "fecha": "2026-12-15T11:10:51Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Exacto, Dinamarca! 🎢"
     },
     {
      "autor": "@AngelesBarrios-e3s",
@@ -81,8 +81,8 @@
      "likes": 0,
      "fecha": "2026-12-15T11:08:27Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Correcto, República Dominicana! 🏝️"
     },
     {
      "autor": "@AngelesBarrios-e3s",
@@ -159,9 +159,9 @@
   "i5zy9cfL7tI": {
    "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
    "visible": "public",
-   "vistas": 465,
+   "vistas": 458,
    "likes": 6,
-   "comentarios": 1,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@marialaurapini2128",
@@ -169,23 +169,23 @@
      "likes": 0,
      "fecha": "2026-12-15T18:26:44Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡6/6, imparable! 🎬"
     }
    ]
   },
   "QKbtOOkNk4o": {
    "titulo": "Piensa rápido: ¿qué país es 🏙️🦁🌳? #shorts",
    "visible": "public",
-   "vistas": 380,
-   "likes": 6,
+   "vistas": 424,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "OHUzRlIotiM": {
    "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
    "visible": "public",
-   "vistas": 1001,
+   "vistas": 1000,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -193,15 +193,25 @@
   "39Ihyonnu5Y": {
    "titulo": "Piensa rápido: ¿qué película es 🐔🏃🥧? #shorts",
    "visible": "public",
-   "vistas": 675,
-   "likes": 16,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 803,
+   "likes": 19,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@Regina-s9b7h",
+     "texto": "Todas",
+     "likes": 0,
+     "fecha": "2026-12-16T16:38:29Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "Z61kQFMno2U": {
    "titulo": "🗼🥐🍷 Empieza fácil… y acaba en 🏰🍷💶 #shorts",
    "visible": "public",
-   "vistas": 1024,
+   "vistas": 1022,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -219,18 +229,36 @@
   "H3RI6oSQAAs": {
    "titulo": "🧟🏫🇰🇷 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "public",
-   "vistas": 778,
-   "likes": 13,
-   "comentarios": 2,
+   "vistas": 876,
+   "likes": 17,
+   "comentarios": 6,
    "ultimos": [
+    {
+     "autor": "@yaritzarodriguezperez9426",
+     "texto": "6/6",
+     "likes": 0,
+     "fecha": "2026-12-16T17:37:18Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
+     "autor": "@yaritzarodriguezperez9426",
+     "texto": "Ozark",
+     "likes": 0,
+     "fecha": "2026-12-16T17:37:04Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
     {
      "autor": "@AngelesBarrios-e3s",
      "texto": "Este es Tom y Jerry",
      "likes": 0,
      "fecha": "2026-12-15T18:12:51Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Correcto, era Tom y Jerry! 🐭"
     },
     {
      "autor": "@AngelesBarrios-e3s",
@@ -238,25 +266,25 @@
      "likes": 0,
      "fecha": "2026-12-15T18:12:25Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Acertaste, era Bob Esponja! 🧽"
     }
    ]
   },
   "XnRiIjQPUjM": {
    "titulo": "Piensa rápido: ¿qué película es 🌌🪱🏜️? #shorts",
    "visible": "public",
-   "vistas": 811,
-   "likes": 12,
+   "vistas": 833,
+   "likes": 13,
    "comentarios": 0,
    "ultimos": []
   },
   "9GSZmVGjdP8": {
    "titulo": "🌊🏰🐴 ¿Puedes con la última? 🌍 #shorts",
    "visible": "public",
-   "vistas": 1016,
+   "vistas": 1020,
    "likes": 12,
-   "comentarios": 2,
+   "comentarios": 3,
    "ultimos": [
     {
      "autor": "@DANIELARodrigyez-h3h",
@@ -264,8 +292,8 @@
      "likes": 0,
      "fecha": "2026-12-15T16:45:01Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Ánimo, la próxima seguro que sale mejor! 💪"
     },
     {
      "autor": "@EmanuelHernandez-f6x",
@@ -281,7 +309,7 @@
   "G0ZrA3nhwc8": {
    "titulo": "6 series escondidas y ninguna pista 👻🔫🎒 #shorts",
    "visible": "public",
-   "vistas": 1119,
+   "vistas": 1117,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -289,9 +317,9 @@
   "3GXVheuRkvo": {
    "titulo": "👻🚫🔫 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 973,
-   "likes": 9,
-   "comentarios": 1,
+   "vistas": 970,
+   "likes": 10,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@JesusPovedano-d4n",
@@ -299,15 +327,15 @@
      "likes": 0,
      "fecha": "2026-12-15T21:41:40Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡Gracias por jugar! Las respuestas están en la descripción para comprobar tu puntuación 🎬"
     }
    ]
   },
   "OssINJtz22w": {
    "titulo": "¿Reconoces el país en 🥘💃🐂? 🌍 #shorts",
    "visible": "public",
-   "vistas": 842,
+   "vistas": 846,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -315,31 +343,31 @@
   "AiHbSD1aLx4": {
    "titulo": "🐛🐞🦗 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "public",
-   "vistas": 1090,
+   "vistas": 1086,
    "likes": 13,
    "comentarios": 0,
    "ultimos": []
   },
   "6PGqhjOIwdo": {
    "titulo": "6 películas escondidas en emojis 🎬 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 890,
+   "likes": 9,
    "comentarios": 0,
    "ultimos": []
   },
   "V5nWhZHpop8": {
    "titulo": "🏔️🦙🧂 Esta es de nivel experto 🌍 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 887,
+   "likes": 11,
    "comentarios": 0,
    "ultimos": []
   },
   "KohGDO5jiaQ": {
    "titulo": "🧙‍♀️🐈‍⬛👧 Sin opciones: ¿qué serie es? 📺 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 97,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
