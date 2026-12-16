@@ -18,5 +18,65 @@
   "accion": "ignorado",
   "fecha": "2026-12-15",
   "motivo": "Comentario sin texto"
+ },
+ "UgwYOBrLJzneGXeqcTJ4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡Gracias por jugar! Las respuestas están en la descripción para comprobar tu puntuación 🎬"
+ },
+ "UgzyKbhmJsF58cu4zPd4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡6/6, imparable! 🎬"
+ },
+ "UgwP_vINhXAZNbZ9Ktl4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡Correcto, era Tom y Jerry! 🐭"
+ },
+ "Ugz9tk1UbRvFQJ65Zml4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡Acertaste, era Bob Esponja! 🧽"
+ },
+ "UgxQ4zPhpqllfKSSlTt4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡Ánimo, la próxima seguro que sale mejor! 💪"
+ },
+ "Ugyb_VRNwx85yUOpFVp4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡Exacto, Dinamarca! 🎢"
+ },
+ "Ugz8gJhF_x64-KUVcBR4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-16",
+  "texto": "¡Correcto, República Dominicana! 🏝️"
+ },
+ "Ugxf9fMr_RObLy53xGZ4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-16",
+  "motivo": "Solo un emoji, sin contenido a responder"
+ },
+ "Ugwv8lnXOuVUCu9Ojkl4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-16",
+  "motivo": "Respuesta suelta sin pregunta; límite de respuestas diarias"
+ },
+ "UgzQEBzvjt7ET5CkmlJ4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-16",
+  "motivo": "Respuesta suelta sin pregunta; límite de respuestas diarias"
+ },
+ "Ugy2Lsu1avZ1xtEHd0t4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-16",
+  "motivo": "Mismo usuario ya respondido; límite de respuestas diarias"
+ },
+ "UgxJjCRN8ozLSyVrhXh4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-16",
+  "motivo": "Mismo usuario ya respondido; límite de respuestas diarias"
  }
 }
