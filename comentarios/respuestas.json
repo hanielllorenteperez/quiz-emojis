@@ -1,11 +1,20 @@
 {
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "responder": [
-  {"id": "UgyeEnID-My9ZoF-9j14AaABAg", "texto": "¡6/6, imparable! 🌍 Gracias por jugar."},
-  {"id": "UgxKjUe1HyF7wepFl7J4AaABAg", "texto": "¡5/6, casi perfecto! 📺 La próxima seguro que caen las 6."}
+  {"id": "UgwYOBrLJzneGXeqcTJ4AaABAg", "texto": "¡Gracias por jugar! Las respuestas están en la descripción para comprobar tu puntuación 🎬"},
+  {"id": "UgzyKbhmJsF58cu4zPd4AaABAg", "texto": "¡6/6, imparable! 🎬"},
+  {"id": "UgwP_vINhXAZNbZ9Ktl4AaABAg", "texto": "¡Correcto, era Tom y Jerry! 🐭"},
+  {"id": "Ugz9tk1UbRvFQJ65Zml4AaABAg", "texto": "¡Acertaste, era Bob Esponja! 🧽"},
+  {"id": "UgxQ4zPhpqllfKSSlTt4AaABAg", "texto": "¡Ánimo, la próxima seguro que sale mejor! 💪"},
+  {"id": "Ugyb_VRNwx85yUOpFVp4AaABAg", "texto": "¡Exacto, Dinamarca! 🎢"},
+  {"id": "Ugz8gJhF_x64-KUVcBR4AaABAg", "texto": "¡Correcto, República Dominicana! 🏝️"}
  ],
  "avisar": [],
  "ignorar": [
-  {"id": "UgzRRa7E4-NMZRsfi8N4AaABAg", "motivo": "Comentario sin texto"}
+  {"id": "Ugxf9fMr_RObLy53xGZ4AaABAg", "motivo": "Solo un emoji, sin contenido a responder"},
+  {"id": "Ugwv8lnXOuVUCu9Ojkl4AaABAg", "motivo": "Respuesta suelta sin pregunta; límite de respuestas diarias"},
+  {"id": "UgzQEBzvjt7ET5CkmlJ4AaABAg", "motivo": "Respuesta suelta sin pregunta; límite de respuestas diarias"},
+  {"id": "Ugy2Lsu1avZ1xtEHd0t4AaABAg", "motivo": "Mismo usuario ya respondido; límite de respuestas diarias"},
+  {"id": "UgxJjCRN8ozLSyVrhXh4AaABAg", "motivo": "Mismo usuario ya respondido; límite de respuestas diarias"}
  ]
 }
