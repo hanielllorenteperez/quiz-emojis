@@ -55,3 +55,11 @@
 ### 2026-12-16 07:47 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49746124053)
 - 6 países escondidos en emojis 🌍 #shorts → https://youtube.com/shorts/X8yXqhOEsos (público el 2026-12-16T23:00:00.000Z UTC)
 - ¿Te atreves sin opciones? 🤠🤖🏜️ 📺 #shorts → https://youtube.com/shorts/jYM4MU9Dj70 (público el 2026-12-17T01:30:00.000Z UTC)
+
+### 2026-12-17 01:52 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/49952584282)
+- Piensa rápido: ¿qué película es 🐉⚔️👧? #shorts → https://youtube.com/shorts/j-J2rsaJ5WM (público el 2026-12-17T13:00:00.000Z UTC)
+- ¿Cuánto sabes de países? Pruébalo con emojis 🌍 #shorts → https://youtube.com/shorts/GKqCV2_d3w0 (público el 2026-12-17T15:30:00.000Z UTC)
+- 🚐🎤🌟 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/kTAtcXRtQXg (público el 2026-12-17T18:00:00.000Z UTC)
+- ¿Reconoces la película en 🐺👧🧺? 🎬 #shorts → https://youtube.com/shorts/PDWt1OBklU0 (público el 2026-12-17T20:30:00.000Z UTC)
+- ¿Reconoces el país en 🎭⚽🌴? 🌍 #shorts → https://youtube.com/shorts/jp2t0nYGiRU (público el 2026-12-17T23:00:00.000Z UTC)
+- ¿Te atreves sin opciones? 🏥👨‍⚕️🩺 📺 #shorts → https://youtube.com/shorts/65Z8RBt1w-0 (público el 2026-12-18T01:30:00.000Z UTC)
