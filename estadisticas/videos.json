@@ -1,8 +1,8 @@
 {
- "leido": "2026-12-18T20:01:03Z",
+ "leido": "2026-12-18T20:28:50Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 46,
+  "suscriptores": 45,
   "suscriptores_ocultos": false,
   "vistas": 26280,
   "videos": 35
@@ -375,7 +375,7 @@
   "Kx8EJn4H-oA": {
    "titulo": "¿Reconoces la película en 🦈🏖️🩸? 🎬 #shorts",
    "visible": "public",
-   "vistas": 802,
+   "vistas": 788,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -383,7 +383,7 @@
   "X8yXqhOEsos": {
    "titulo": "6 países escondidos en emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 561,
+   "vistas": 558,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -435,7 +435,7 @@
   "kTAtcXRtQXg": {
    "titulo": "🚐🎤🌟 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "public",
-   "vistas": 329,
+   "vistas": 319,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -462,7 +462,7 @@
   "PDWt1OBklU0": {
    "titulo": "¿Reconoces la película en 🐺👧🧺? 🎬 #shorts",
    "visible": "public",
-   "vistas": 849,
+   "vistas": 851,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -470,15 +470,15 @@
   "jp2t0nYGiRU": {
    "titulo": "¿Reconoces el país en 🎭⚽🌴? 🌍 #shorts",
    "visible": "public",
-   "vistas": 420,
-   "likes": 6,
+   "vistas": 438,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "65Z8RBt1w-0": {
    "titulo": "¿Te atreves sin opciones? 🏥👨‍⚕️🩺 📺 #shorts",
    "visible": "public",
-   "vistas": 268,
+   "vistas": 278,
    "likes": 4,
    "comentarios": 1,
    "ultimos": [
@@ -496,7 +496,7 @@
   "4yMfijZQVmw": {
    "titulo": "🌳🦝🚀 + 5 películas más para adivinar 🎬 #shorts",
    "visible": "public",
-   "vistas": 883,
+   "vistas": 882,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -504,7 +504,7 @@
   "QZOh1gyTvhY": {
    "titulo": "🕌🌴🏺 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
-   "vistas": 817,
+   "vistas": 825,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -512,10 +512,19 @@
   "ssmlPwq8SOs": {
    "titulo": "6 series escondidas y ninguna pista 👨‍👩‍👧‍👦📹🏠 #shorts",
    "visible": "public",
-   "vistas": 473,
-   "likes": 10,
-   "comentarios": 1,
+   "vistas": 677,
+   "likes": 11,
+   "comentarios": 2,
    "ultimos": [
+    {
+     "autor": "@DixonGaelObandoObando",
+     "texto": "Literal es",
+     "likes": 0,
+     "fecha": "2026-12-18T20:18:38Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
     {
      "autor": "@Matiechus",
      "texto": "1.Dragoball\n2. Tom y jerry",
