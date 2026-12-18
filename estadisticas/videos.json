@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-18T13:19:09Z",
+ "leido": "2026-12-18T13:47:11Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 40,
@@ -440,6 +440,15 @@
    "comentarios": 1,
    "ultimos": [
     {
+     "autor": "@VíctorManuelGómezNuñez-x2o",
+     "texto": "",
+     "likes": 1,
+     "fecha": "2026-12-18T13:34:07Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    },
+    {
      "autor": "@MariaisabelMartinez-n8m",
      "texto": "Ufigkgkgkckc😅😅😅😊😊",
      "likes": 0,
@@ -487,7 +496,7 @@
   "4yMfijZQVmw": {
    "titulo": "🌳🦝🚀 + 5 películas más para adivinar 🎬 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
