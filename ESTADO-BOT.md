@@ -63,3 +63,11 @@
 - ¿Reconoces la película en 🐺👧🧺? 🎬 #shorts → https://youtube.com/shorts/PDWt1OBklU0 (público el 2026-12-17T20:30:00.000Z UTC)
 - ¿Reconoces el país en 🎭⚽🌴? 🌍 #shorts → https://youtube.com/shorts/jp2t0nYGiRU (público el 2026-12-17T23:00:00.000Z UTC)
 - ¿Te atreves sin opciones? 🏥👨‍⚕️🩺 📺 #shorts → https://youtube.com/shorts/65Z8RBt1w-0 (público el 2026-12-18T01:30:00.000Z UTC)
+
+### 2026-12-18 00:18 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/50189051421)
+- 🌳🦝🚀 + 5 películas más para adivinar 🎬 #shorts → https://youtube.com/shorts/4yMfijZQVmw (público el 2026-12-18T13:00:00.000Z UTC)
+- 🕌🌴🏺 Esta es de nivel experto 🌍 #shorts → https://youtube.com/shorts/QZOh1gyTvhY (público el 2026-12-18T15:30:00.000Z UTC)
+- 6 series escondidas y ninguna pista 👨‍👩‍👧‍👦📹🏠 #shorts → https://youtube.com/shorts/ssmlPwq8SOs (público el 2026-12-18T18:00:00.000Z UTC)
+- Adivina la película con emojis 🎬 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/OhM7ALHm-80 (público el 2026-12-18T20:30:00.000Z UTC)
+- 🌲💻🏰 ¿Puedes con la última? 🌍 #shorts → https://youtube.com/shorts/QN14jWRfmhs (público el 2026-12-18T23:00:00.000Z UTC)
+- 6 series escondidas y ninguna pista 🏭☢️🚨 #shorts → https://youtube.com/shorts/TDDhOokGSrw (público el 2026-12-19T01:30:00.000Z UTC)
