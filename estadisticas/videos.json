@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T09:58:46Z",
+ "leido": "2026-12-19T15:10:47Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 46,
+  "suscriptores": 49,
   "suscriptores_ocultos": false,
   "vistas": 28159,
-  "videos": 38
+  "videos": 39
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -177,7 +177,7 @@
   "QKbtOOkNk4o": {
    "titulo": "Piensa rápido: ¿qué país es 🏙️🦁🌳? #shorts",
    "visible": "public",
-   "vistas": 423,
+   "vistas": 424,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -417,8 +417,8 @@
   "GKqCV2_d3w0": {
    "titulo": "¿Cuánto sabes de países? Pruébalo con emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 828,
-   "likes": 13,
+   "vistas": 919,
+   "likes": 20,
    "comentarios": 1,
    "ultimos": [
     {
@@ -435,8 +435,8 @@
   "kTAtcXRtQXg": {
    "titulo": "🚐🎤🌟 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "public",
-   "vistas": 453,
-   "likes": 7,
+   "vistas": 474,
+   "likes": 15,
    "comentarios": 2,
    "ultimos": [
     {
@@ -462,16 +462,26 @@
   "PDWt1OBklU0": {
    "titulo": "¿Reconoces la película en 🐺👧🧺? 🎬 #shorts",
    "visible": "public",
-   "vistas": 869,
-   "likes": 12,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 870,
+   "likes": 14,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@MaribelPonceValdes",
+     "texto": "🎉   😭     📚",
+     "likes": 0,
+     "fecha": "2026-12-19T13:15:52Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "jp2t0nYGiRU": {
    "titulo": "¿Reconoces el país en 🎭⚽🌴? 🌍 #shorts",
    "visible": "public",
-   "vistas": 628,
-   "likes": 7,
+   "vistas": 735,
+   "likes": 14,
    "comentarios": 1,
    "ultimos": [
     {
@@ -549,7 +559,7 @@
   "OhM7ALHm-80": {
    "titulo": "Adivina la película con emojis 🎬 ¿Llegas a la 6? #shorts",
    "visible": "public",
-   "vistas": 1013,
+   "vistas": 1014,
    "likes": 8,
    "comentarios": 1,
    "ultimos": [
@@ -567,24 +577,24 @@
   "QN14jWRfmhs": {
    "titulo": "🌲💻🏰 ¿Puedes con la última? 🌍 #shorts",
    "visible": "public",
-   "vistas": 97,
-   "likes": 1,
+   "vistas": 877,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
   "TDDhOokGSrw": {
    "titulo": "6 series escondidas y ninguna pista 🏭☢️🚨 #shorts",
    "visible": "public",
-   "vistas": 0,
-   "likes": 0,
+   "vistas": 868,
+   "likes": 12,
    "comentarios": 0,
    "ultimos": []
   },
   "ABb7DS3r4WU": {
    "titulo": "🔨⚡🌈 Esta es de nivel experto 🎬 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 860,
+   "likes": 19,
    "comentarios": 0,
    "ultimos": []
   },
