@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T15:27:24Z",
+ "leido": "2026-12-19T19:16:15Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 49,
   "suscriptores_ocultos": false,
-  "vistas": 28159,
-  "videos": 39
+  "vistas": 31156,
+  "videos": 41
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -317,7 +317,7 @@
   "3GXVheuRkvo": {
    "titulo": "👻🚫🔫 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 1160,
+   "vistas": 1161,
    "likes": 15,
    "comentarios": 2,
    "ultimos": [
@@ -335,7 +335,7 @@
   "OssINJtz22w": {
    "titulo": "¿Reconoces el país en 🥘💃🐂? 🌍 #shorts",
    "visible": "public",
-   "vistas": 1077,
+   "vistas": 1078,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -375,7 +375,7 @@
   "Kx8EJn4H-oA": {
    "titulo": "¿Reconoces la película en 🦈🏖️🩸? 🎬 #shorts",
    "visible": "public",
-   "vistas": 821,
+   "vistas": 824,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -409,7 +409,7 @@
   "j-J2rsaJ5WM": {
    "titulo": "Piensa rápido: ¿qué película es 🐉⚔️👧? #shorts",
    "visible": "public",
-   "vistas": 990,
+   "vistas": 992,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -417,7 +417,7 @@
   "GKqCV2_d3w0": {
    "titulo": "¿Cuánto sabes de países? Pruébalo con emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 1031,
+   "vistas": 1091,
    "likes": 20,
    "comentarios": 1,
    "ultimos": [
@@ -435,8 +435,8 @@
   "kTAtcXRtQXg": {
    "titulo": "🚐🎤🌟 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "public",
-   "vistas": 597,
-   "likes": 15,
+   "vistas": 916,
+   "likes": 13,
    "comentarios": 2,
    "ultimos": [
     {
@@ -462,7 +462,7 @@
   "PDWt1OBklU0": {
    "titulo": "¿Reconoces la película en 🐺👧🧺? 🎬 #shorts",
    "visible": "public",
-   "vistas": 870,
+   "vistas": 1165,
    "likes": 14,
    "comentarios": 1,
    "ultimos": [
@@ -480,8 +480,8 @@
   "jp2t0nYGiRU": {
    "titulo": "¿Reconoces el país en 🎭⚽🌴? 🌍 #shorts",
    "visible": "public",
-   "vistas": 885,
-   "likes": 14,
+   "vistas": 1073,
+   "likes": 13,
    "comentarios": 1,
    "ultimos": [
     {
@@ -498,7 +498,7 @@
   "65Z8RBt1w-0": {
    "titulo": "¿Te atreves sin opciones? 🏥👨‍⚕️🩺 📺 #shorts",
    "visible": "public",
-   "vistas": 340,
+   "vistas": 341,
    "likes": 5,
    "comentarios": 1,
    "ultimos": [
@@ -516,7 +516,7 @@
   "4yMfijZQVmw": {
    "titulo": "🌳🦝🚀 + 5 películas más para adivinar 🎬 #shorts",
    "visible": "public",
-   "vistas": 909,
+   "vistas": 908,
    "likes": 16,
    "comentarios": 0,
    "ultimos": []
@@ -524,7 +524,7 @@
   "QZOh1gyTvhY": {
    "titulo": "🕌🌴🏺 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
-   "vistas": 841,
+   "vistas": 842,
    "likes": 8,
    "comentarios": 0,
    "ultimos": []
@@ -532,7 +532,7 @@
   "ssmlPwq8SOs": {
    "titulo": "6 series escondidas y ninguna pista 👨‍👩‍👧‍👦📹🏠 #shorts",
    "visible": "public",
-   "vistas": 895,
+   "vistas": 894,
    "likes": 8,
    "comentarios": 2,
    "ultimos": [
@@ -577,40 +577,50 @@
   "QN14jWRfmhs": {
    "titulo": "🌲💻🏰 ¿Puedes con la última? 🌍 #shorts",
    "visible": "public",
-   "vistas": 808,
-   "likes": 9,
+   "vistas": 1124,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "TDDhOokGSrw": {
    "titulo": "6 series escondidas y ninguna pista 🏭☢️🚨 #shorts",
    "visible": "public",
-   "vistas": 868,
-   "likes": 12,
+   "vistas": 1114,
+   "likes": 11,
    "comentarios": 0,
    "ultimos": []
   },
   "ABb7DS3r4WU": {
    "titulo": "🔨⚡🌈 Esta es de nivel experto 🎬 #shorts",
    "visible": "public",
-   "vistas": 875,
-   "likes": 19,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 1119,
+   "likes": 17,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@davidbustamante-z4f",
+     "texto": "Hacerte todos",
+     "likes": 0,
+     "fecha": "2026-12-19T16:15:07Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "BhTV8NjUvWA": {
    "titulo": "De 🗼🥐🍷 a 🧀⛷️🏦: reto de países 🌍 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 429,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "hOrvTdwlSmo": {
    "titulo": "6 series escondidas y ninguna pista 🧙🐺⚔️ #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 239,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
