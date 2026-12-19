@@ -77,3 +77,7 @@
 - De 🗼🥐🍷 a 🧀⛷️🏦: reto de países 🌍 #shorts → https://youtube.com/shorts/BhTV8NjUvWA (público el 2026-12-19T15:30:00.000Z UTC)
 - 6 series escondidas y ninguna pista 🧙🐺⚔️ #shorts → https://youtube.com/shorts/hOrvTdwlSmo (público el 2026-12-19T18:00:00.000Z UTC)
 - 🐟🐟💭 + 5 películas más para adivinar 🎬 #shorts → https://youtube.com/shorts/5VxUSGy_tlo (público el 2026-12-19T20:30:00.000Z UTC)
+
+### 2026-12-19 15:18 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/50503413421)
+- Piensa rápido: ¿qué país es 🐫🕌🫖? #shorts → https://youtube.com/shorts/0r-82fdgtk4 (público el 2026-12-19T23:00:00.000Z UTC)
+- ¿Te atreves sin opciones? ⛏️🕳️⏳ 📺 #shorts → https://youtube.com/shorts/7k8H2GU9H1Y (público el 2026-12-20T01:30:00.000Z UTC)

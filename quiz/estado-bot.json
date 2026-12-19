@@ -43,9 +43,11 @@
   "país:Lituania",
   "país:Luxemburgo",
   "país:Maldivas",
+  "país:Marruecos",
   "país:Mongolia",
   "país:México",
   "país:Mónaco",
+  "país:Nepal",
   "país:Nicaragua",
   "país:Noruega",
   "país:Nueva Zelanda",
@@ -57,6 +59,7 @@
   "país:Ruanda",
   "país:Rumanía",
   "país:Rusia",
+  "país:Senegal",
   "país:Singapur",
   "país:Sri Lanka",
   "país:Sudáfrica",
@@ -153,6 +156,7 @@
   "serie:Chernobyl",
   "serie:Danny Phantom",
   "serie:Dark",
+  "serie:Dexter",
   "serie:Dora la exploradora",
   "serie:Dr. House",
   "serie:Dragon Ball",
@@ -161,6 +165,7 @@
   "serie:Estamos muertos",
   "serie:Friends",
   "serie:Gambito de dama",
+  "serie:Gossip Girl",
   "serie:Grey's Anatomy",
   "serie:Hannah Montana",
   "serie:Hell's Kitchen",
@@ -202,6 +207,7 @@
   "serie:The Mandalorian",
   "serie:The Office",
   "serie:The Resident",
+  "serie:The Walking Dead",
   "serie:The Witcher",
   "serie:Tom y Jerry",
   "serie:Vikingos",
@@ -941,6 +947,40 @@
    "url": "https://youtube.com/shorts/5VxUSGy_tlo",
    "modo": "programado",
    "publica": "2026-12-19T20:30:00.000Z"
+  },
+  {
+   "nombre": "e20261219-1513-1",
+   "fecha": "2026-12-19T15:18:01.000Z",
+   "tema": "país",
+   "palabras": [
+    "Argentina",
+    "Italia",
+    "Países Bajos",
+    "Marruecos",
+    "Senegal",
+    "Nepal"
+   ],
+   "titulo": "Piensa rápido: ¿qué país es 🐫🕌🫖? #shorts",
+   "url": "https://youtube.com/shorts/0r-82fdgtk4",
+   "modo": "programado",
+   "publica": "2026-12-19T23:00:00.000Z"
+  },
+  {
+   "nombre": "e20261219-1513-2",
+   "fecha": "2026-12-19T15:18:03.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Paw Patrol",
+    "Dora la exploradora",
+    "The Walking Dead",
+    "Dexter",
+    "Gossip Girl",
+    "Dark"
+   ],
+   "titulo": "¿Te atreves sin opciones? ⛏️🕳️⏳ 📺 #shorts",
+   "url": "https://youtube.com/shorts/7k8H2GU9H1Y",
+   "modo": "programado",
+   "publica": "2026-12-20T01:30:00.000Z"
   }
  ]
 }
