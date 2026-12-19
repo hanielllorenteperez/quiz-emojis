@@ -71,3 +71,9 @@
 - Adivina la película con emojis 🎬 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/OhM7ALHm-80 (público el 2026-12-18T20:30:00.000Z UTC)
 - 🌲💻🏰 ¿Puedes con la última? 🌍 #shorts → https://youtube.com/shorts/QN14jWRfmhs (público el 2026-12-18T23:00:00.000Z UTC)
 - 6 series escondidas y ninguna pista 🏭☢️🚨 #shorts → https://youtube.com/shorts/TDDhOokGSrw (público el 2026-12-19T01:30:00.000Z UTC)
+
+### 2026-12-19 00:14 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/50414696436)
+- 🔨⚡🌈 Esta es de nivel experto 🎬 #shorts → https://youtube.com/shorts/ABb7DS3r4WU (público el 2026-12-19T13:00:00.000Z UTC)
+- De 🗼🥐🍷 a 🧀⛷️🏦: reto de países 🌍 #shorts → https://youtube.com/shorts/BhTV8NjUvWA (público el 2026-12-19T15:30:00.000Z UTC)
+- 6 series escondidas y ninguna pista 🧙🐺⚔️ #shorts → https://youtube.com/shorts/hOrvTdwlSmo (público el 2026-12-19T18:00:00.000Z UTC)
+- 🐟🐟💭 + 5 películas más para adivinar 🎬 #shorts → https://youtube.com/shorts/5VxUSGy_tlo (público el 2026-12-19T20:30:00.000Z UTC)
