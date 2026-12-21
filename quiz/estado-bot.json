@@ -17,6 +17,8 @@
   "país:Colombia",
   "país:Corea del Sur",
   "país:Costa Rica",
+  "país:Croacia",
+  "país:Cuba",
   "país:Dinamarca",
   "país:Egipto",
   "país:Emiratos Árabes",
@@ -185,6 +187,7 @@
   "serie:Dora la exploradora",
   "serie:Dr. House",
   "serie:Dragon Ball",
+  "serie:El Chavo del 8",
   "serie:El juego del calamar",
   "serie:El laboratorio de Dexter",
   "serie:Estamos muertos",
@@ -201,6 +204,7 @@
   "serie:Las Tortugas Ninja",
   "serie:Las chicas superpoderosas",
   "serie:Los Muppets",
+  "serie:Los Pitufos",
   "serie:Los Simpson",
   "serie:Los anillos de poder",
   "serie:Los hechiceros de Waverly Place",
@@ -215,6 +219,7 @@
   "serie:Ozark",
   "serie:Paw Patrol",
   "serie:Peppa Pig",
+  "serie:Phineas y Ferb",
   "serie:Pokémon",
   "serie:Prison Break",
   "serie:Rick y Morty",
@@ -225,6 +230,7 @@
   "serie:Stranger Things",
   "serie:Succession",
   "serie:Suits",
+  "serie:Supercampeones",
   "serie:Teen Wolf",
   "serie:The Bear",
   "serie:The Big Bang Theory",
@@ -1179,6 +1185,42 @@
    "url": "https://youtube.com/shorts/7ndwQbsRCdQ",
    "modo": "programado",
    "publica": "2026-12-22T01:30:00.000Z"
+  },
+  {
+   "nombre": "e20261221-1932-1",
+   "fecha": "2026-12-21T19:36:53.000Z",
+   "tema": "país",
+   "palabras": [
+    "Cuba",
+    "Alemania",
+    "Croacia",
+    "Bután"
+   ],
+   "titulo": "¿Reconoces el país en 🏖️⛵🏰? 🌍 #shorts",
+   "url": "https://youtube.com/shorts/aq3RnYp6MKM",
+   "modo": "programado",
+   "publica": "2026-12-22T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261221-1932-2",
+   "fecha": "2026-12-21T19:36:56.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Los Pitufos",
+    "El Chavo del 8",
+    "Phineas y Ferb",
+    "Supercampeones",
+    "Danny Phantom",
+    "The Bear"
+   ],
+   "titulo": "⚽🇯🇵👦 Sin opciones: ¿qué serie es? 📺 #shorts",
+   "url": "https://youtube.com/shorts/PdVw7htiu08",
+   "modo": "programado",
+   "publica": "2026-12-22T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
   }
  ]
 }
