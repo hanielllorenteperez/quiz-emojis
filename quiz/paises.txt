@@ -7,7 +7,7 @@
 🗽 🍔 🏈|Estados Unidos|1
 🏜️ 🐫 🔺|Egipto|1
 🦘 🐨 🏄|Australia|1
-🥘 💃 🐂|España|2
+🥘 💃 🐂|España|1
 🎡 ☕ 👑|Reino Unido|2
 🍺 🌭 🏰|Alemania|2
 🎭 ⚽ 🌴|Brasil|2
@@ -16,11 +16,11 @@
 🏛️ 🫒 🏺|Grecia|2
 🪆 ❄️ 🩰|Rusia|2
 🧀 🌷 🚲|Países Bajos|2
-🦙 ⛰️ 🏯|Perú|3
+🦙 ⛰️ 🏯|Perú|1
 🍫 🧇 🍟|Bélgica|3
-⌚ 🧀 🏔️|Suiza|3
-🚬 🥃 🚗|Cuba|3
-☕ 🦋 💐|Colombia|3
+⌚ 🧀 🏔️|Suiza|1
+🚬 🥃 🚗|Cuba|1
+☕ 🦋 💐|Colombia|1
 🐘 🛕 🍜|Tailandia|3
 🌋 🧖 ❄️|Islandia|4
 🍀 🍺 🎻|Irlanda|4
@@ -33,7 +33,7 @@
 🎢 🧱 🧜‍♀️|Dinamarca|5
 🎼 🎿 🥨|Austria|5
 🧛 🏰 🐺|Rumanía|5
-🐓 ⚽ 🚢|Portugal|4
+🐓 ⚽ 🚢|Portugal|1
 🏖️ 🍹 🏝️|República Dominicana|3
 🏔️ 🦙 🧂|Bolivia|4
 🧉 🏖️ ⚽|Uruguay|4

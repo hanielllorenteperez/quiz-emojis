@@ -11,23 +11,23 @@
 👻 🚫 🔫|Los Cazafantasmas|1
 🐼 🥋|Kung Fu Panda|1
 🟢 👹 🏰|Shrek|1
-🍌 👓 🟡|Los Minions|2
+🍌 👓 🟡|Los Minions|1
 👹 👶 🚪|Monsters, Inc.|2
-🐀 👨‍🍳|Ratatouille|2
-👴 🎈 🏠|Up|2
-🧜‍♀️ 🐚 🦀|La sirenita|2
-🧞 🪔 🐒|Aladdín|2
-🌹 👸 🐺|La bella y la bestia|2
-🚗 🏁 ⚡|Cars|2
+🐀 👨‍🍳|Ratatouille|1
+👴 🎈 🏠|Up|1
+🧜‍♀️ 🐚 🦀|La sirenita|1
+🧞 🪔 🐒|Aladdín|1
+🌹 👸 🐺|La bella y la bestia|1
+🚗 🏁 ⚡|Cars|1
 🤖 🌱 🚀|WALL-E|2
 🐘 🎪 👂|Dumbo|2
 🐒 🌴 👨|Tarzán|2
-🍎 👸 🪞|Blancanieves|2
-👠 🎃 🕛|La Cenicienta|2
+🍎 👸 🪞|Blancanieves|1
+👠 🎃 🕛|La Cenicienta|1
 🐶 ⚫ ⚪|101 dálmatas|2
 🦸 👨‍👩‍👧‍👦 😷|Los Increíbles|2
-😊 😢 😡 🧠|Intensamente|2
-💀 🎸 🌼|Coco|2
+😊 😢 😡 🧠|Intensamente|1
+💀 🎸 🌼|Coco|1
 🐉 🧒 ⚔️|Cómo entrenar a tu dragón|2
 🦍 🏙️ ✈️|King Kong|2
 🦈 🏖️ 🩸|Tiburón|2
@@ -72,11 +72,11 @@
 🧜‍♂️ 🔱 🌊|Aquaman|2
 🦸‍♀️ 🛡️ 🏛️|Mujer Maravilla|2
 🐱 👢 ⚔️|El gato con botas|2
-🦊 🐰 👮|Zootopia|2
+🦊 🐰 👮|Zootopia|1
 🐶 🎈 ⚡|Bolt|4
 🎤 🐨 🎭|Sing|2
 🐾 🏠 🚪|La vida secreta de tus mascotas|3
-🌺 🌊 🚣|Moana|2
+🌺 🌊 🚣|Moana|1
 🔥 💧 💕|Elementos|2
 🎹 👻 🎷|Soul|3
 🦕 👦 🌾|Un gran dinosaurio|4
@@ -86,12 +86,12 @@
 👰 💀 💍|El cadáver de la novia|3
 🚪 🧵 🔘|Coraline|4
 🐔 🏃 🥧|Pollitos en fuga|3
-🚀 👨‍🚀 ⭐|La guerra de las galaxias|2
+🚀 👨‍🚀 ⭐|La guerra de las galaxias|1
 👻 👦 👀|El sexto sentido|4
 🐦 🏠 😱|Los pájaros|5
 🚿 🔪 🏨|Psicosis|4
 🧟 🚂 🏃|Estación zombie|4
-🦖 🌍 🦕|Jurassic World|2
+🦖 🌍 🦕|Jurassic World|1
 🌪️ 🌽 🚙|Tornado|4
 🌋 🏛️ 💕|Pompeya|5
 ⏳ 👶 👴|El curioso caso de Benjamin Button|4

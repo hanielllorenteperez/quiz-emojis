@@ -7,18 +7,18 @@
 🧒 👧 🕵️ 🏚️|Scooby-Doo|1
 🔴 🎭 💰|La casa de papel|1
 🦑 🎮 💀|El juego del calamar|1
-🚲 🔦 👾|Stranger Things|2
-🐉 👑 ⚔️|Juego de tronos|2
-☕ 🛋️ 👫|Friends|2
+🚲 🔦 👾|Stranger Things|1
+🐉 👑 ⚔️|Juego de tronos|1
+☕ 🛋️ 👫|Friends|1
 🧟 🚶 🔫|The Walking Dead|2
-👨‍🔬 🧪 💰|Breaking Bad|2
-🖤 🎻 🫳|Merlina|2
+👨‍🔬 🧪 💰|Breaking Bad|1
+🖤 🎻 🫳|Merlina|1
 👨‍⚕️ 💊 🦯|Dr. House|3
 🐴 🎬 🍸|BoJack Horseman|4
 🍕 🐢 🥷|Las Tortugas Ninja|2
 🐉 🟠 ⭐|Dragon Ball|1
 🍥 🦊 🥷|Naruto|1
-👒 🏴‍☠️ 🍖|One Piece|2
+👒 🏴‍☠️ 🍖|One Piece|1
 ⚡ 🐭 ⚾|Pokémon|1
 🗡️ 👹 🎴|Demon Slayer|3
 🧱 🪜 👣|Prison Break|3
@@ -40,7 +40,7 @@
 ⛏️ 🕳️ ⏳|Dark|5
 💊 💵 🌿|Narcos|5
 🩺 🧠 🧩|The Good Doctor|5
-🚀 👨‍🔬 👦|Rick y Morty|2
+🚀 👨‍🔬 👦|Rick y Morty|1
 🏝️ 👨‍✈️ 🤪|La isla de Gilligan|5
 👦 🐶 ⏰|Hora de aventura|3
 🐿️ 🌰 🧒|Alvin y las ardillas|3
@@ -64,7 +64,7 @@
 👩‍🍳 🍕 🔥|Hell's Kitchen|4
 🧛 🧛 🩸|Diarios de vampiros|3
 🐺 🏫 🌕|Teen Wolf|3
-👭 🎸 ⭐|Hannah Montana|2
+👭 🎸 ⭐|Hannah Montana|1
 🧙 👨‍👩‍👧 🪄|Los hechiceros de Waverly Place|3
 🏨 👦 👦|Zack y Cody|3
 🚐 🎤 🌟|Violetta|3
@@ -83,3 +83,8 @@
 🕵️‍♀️ 📓 🏫|Gossip Girl|4
 ⚖️ 👠 👔|Suits|3
 🛸 👁️ 📁|Los expedientes secretos X|3
+💙 🍄 🏡|Los Pitufos|1
+🐱 🔵 🤖|Doraemon|1
+🛢️ 🏠 🥪|El Chavo del 8|1
+🛹 🧢 🐟|Phineas y Ferb|2
+🧚 ✨ 👦|Los Padrinos Mágicos|2
