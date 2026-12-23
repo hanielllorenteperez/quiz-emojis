@@ -12,3 +12,7 @@ Shorts de adivinanzas con emojis para hispanohablantes: 6 retos de fácil a impo
 - Si dicen que una respuesta está mal → compruébalo; si tienen razón, dales las gracias y apúntalo en el motivo.
 - Si proponen una película o un tema → «¡Apuntado para un próximo quiz!».
 - Nada de política ni religión. No respondas a spam, insultos ni enlaces.
+
+## Sonar como una persona (23/12/2026)
+- Varía saludo, estructura y cierre; nunca repitas la misma frase aunque el resultado sea igual.
+- Primero preguntas y comentarios que discutan una respuesta, luego gente nueva; máximo 2 respuestas al mismo usuario por día.
