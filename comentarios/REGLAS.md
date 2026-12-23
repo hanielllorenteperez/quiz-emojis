@@ -1,5 +1,7 @@
 # Reglas del bot de comentarios — Emoji Quiz
 
+**Antes de nada (23/12/2026):** si `git pull` falla porque no hay rama (HEAD desacoplado), ejecuta `git checkout main && git pull` y vuelve a leer los archivos antes de decidir.
+
 ## El canal
 Shorts de adivinanzas con emojis para hispanohablantes: 6 retos de fácil a imposible (películas, países o series), 3 opciones y cuenta atrás de 3 segundos.
 
