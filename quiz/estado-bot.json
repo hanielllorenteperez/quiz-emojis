@@ -1,6 +1,7 @@
 {
  "ciclo": 1,
  "usadas": [
+  "país:Albania",
   "país:Alemania",
   "país:Arabia Saudita",
   "país:Argentina",
@@ -84,6 +85,8 @@
   "país:Vietnam",
   "película:101 dálmatas",
   "película:Ant-Man",
+  "película:Ant-Man y la Avispa",
+  "película:Aquaman",
   "película:Barbie",
   "película:Batman",
   "película:Blancanieves",
@@ -131,9 +134,13 @@
   "película:Guerra mundial Z",
   "película:Halloween",
   "película:Harry Potter",
+  "película:High School Musical",
   "película:Hulk",
+  "película:Intensamente",
+  "película:Interestelar",
   "película:Iron Man",
   "película:It",
+  "película:It: capítulo dos",
   "película:Jurassic Park",
   "película:Jurassic Park 3",
   "película:Jurassic World",
@@ -154,6 +161,7 @@
   "película:Los Superpets",
   "película:Los pájaros",
   "película:Luca",
+  "película:Matrix",
   "película:Maze Runner",
   "película:Misión imposible",
   "película:Moana",
@@ -188,8 +196,11 @@
   "película:Un gran dinosaurio",
   "película:Un lugar en silencio",
   "película:Una aventura extraordinaria",
+  "película:Up",
+  "película:Valiente",
   "película:Volver al futuro",
   "película:Wicked",
+  "película:Zootopia",
   "serie:Black Mirror",
   "serie:Bluey",
   "serie:BoJack Horseman",
@@ -208,6 +219,7 @@
   "serie:El Chavo del 8",
   "serie:El juego del calamar",
   "serie:El laboratorio de Dexter",
+  "serie:Escandalosos",
   "serie:Estamos muertos",
   "serie:Friends",
   "serie:Gambito de dama",
@@ -226,6 +238,7 @@
   "serie:Los Pitufos",
   "serie:Los Simpson",
   "serie:Los anillos de poder",
+  "serie:Los expedientes secretos X",
   "serie:Los hechiceros de Waverly Place",
   "serie:Merlina",
   "serie:Miraculous Ladybug",
@@ -1347,6 +1360,114 @@
    "url": "https://youtube.com/shorts/u4N8ldS0MbU",
    "modo": "programado",
    "publica": "2026-12-23T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261223-0056-1",
+   "fecha": "2026-12-23T01:07:43.000Z",
+   "tema": "película",
+   "palabras": [
+    "Intensamente",
+    "Aquaman",
+    "High School Musical",
+    "It: capítulo dos"
+   ],
+   "titulo": "Piensa rápido: ¿qué película es 🎈🤡2️⃣? #shorts",
+   "url": "https://youtube.com/shorts/dkbssdbTJaU",
+   "modo": "programado",
+   "publica": "2026-12-23T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261223-0056-2",
+   "fecha": "2026-12-23T01:07:47.000Z",
+   "tema": "país",
+   "palabras": [
+    "China",
+    "Suiza",
+    "India",
+    "Vietnam",
+    "Albania",
+    "Lituania"
+   ],
+   "titulo": "🏯🏍️🍜 ¿Qué país es? 6 retos de emojis #shorts",
+   "url": "https://youtube.com/shorts/GknIC5xxy7E",
+   "modo": "programado",
+   "publica": "2026-12-23T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261223-0056-3",
+   "fecha": "2026-12-23T01:07:51.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Scooby-Doo",
+    "Vikingos",
+    "Los expedientes secretos X",
+    "La isla de Gilligan"
+   ],
+   "titulo": "¿Te atreves sin opciones? 🏝️👨‍✈️🤪 📺 #shorts",
+   "url": "https://youtube.com/shorts/7X7pfULfS-o",
+   "modo": "programado",
+   "publica": "2026-12-23T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261223-0056-4",
+   "fecha": "2026-12-23T01:07:54.000Z",
+   "tema": "película",
+   "palabras": [
+    "Zootopia",
+    "Up",
+    "Valiente",
+    "Matrix",
+    "Interestelar",
+    "Ant-Man y la Avispa"
+   ],
+   "titulo": "¿Reconoces la película en 🏹👧🐻? 🎬 #shorts",
+   "url": "https://youtube.com/shorts/3JPqeOQvCSQ",
+   "modo": "programado",
+   "publica": "2026-12-24T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261223-0056-5",
+   "fecha": "2026-12-23T01:07:57.000Z",
+   "tema": "país",
+   "palabras": [
+    "México",
+    "Reino Unido",
+    "Emiratos Árabes",
+    "Laos"
+   ],
+   "titulo": "🎡☕👑 Tienes 3 segundos: adivina el país #shorts",
+   "url": "https://youtube.com/shorts/8UMyOqTxvG4",
+   "modo": "programado",
+   "publica": "2026-12-24T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261223-0056-6",
+   "fecha": "2026-12-23T01:08:00.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Hannah Montana",
+    "Rick y Morty",
+    "Phineas y Ferb",
+    "Escandalosos",
+    "Star Trek",
+    "Dark"
+   ],
+   "titulo": "🐻🐼🐻‍❄️ Sin opciones: ¿qué serie es? 📺 #shorts",
+   "url": "https://youtube.com/shorts/q7yvfHS_JlU",
+   "modo": "programado",
+   "publica": "2026-12-24T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }
