@@ -115,3 +115,11 @@
 - ¿Reconoces la película en 🏹👧🐻? 🎬 #shorts → https://youtube.com/shorts/3JPqeOQvCSQ (público el 2026-12-24T01:30:00.000Z UTC)
 - 🎡☕👑 Tienes 3 segundos: adivina el país #shorts → https://youtube.com/shorts/8UMyOqTxvG4 (público el 2026-12-24T13:00:00.000Z UTC)
 - 🐻🐼🐻‍❄️ Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/q7yvfHS_JlU (público el 2026-12-24T15:30:00.000Z UTC)
+
+### 2026-12-24 01:11 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/51478502410)
+- 🍌👓🟡 Empieza fácil… y acaba en 🐶🚀⚡ #shorts → https://youtube.com/shorts/fldgCJQq7L4 (público el 2026-12-24T18:00:00.000Z UTC)
+- De 🦙⛰️🏯 a 🍵🐘🛕: reto de países 🌍 #shorts → https://youtube.com/shorts/HwbhcS2T9rg (público el 2026-12-24T20:30:00.000Z UTC)
+- ¿Te atreves sin opciones? 🕵️🧠🐶 📺 #shorts → https://youtube.com/shorts/O1H9W0dfljQ (público el 2026-12-24T23:00:00.000Z UTC)
+- 🕷️👦🏫 Esta es de nivel experto 🎬 #shorts → https://youtube.com/shorts/qV7Sr3cfUJg (público el 2026-12-25T01:30:00.000Z UTC)
+- 🪆❄️🩰 Tienes 3 segundos: adivina el país #shorts → https://youtube.com/shorts/lwaEllMuGxY (público el 2026-12-25T13:00:00.000Z UTC)
+- 🗡️👹🎴 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/k_2BtLAqxeE (público el 2026-12-25T15:30:00.000Z UTC)
