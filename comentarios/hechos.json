@@ -248,5 +248,10 @@
   "accion": "ignorado",
   "fecha": "2026-12-23",
   "motivo": "Mismo usuario ya respondido"
+ },
+ "UgwusSaPq8V-MgmcqjN4AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-24",
+  "motivo": "Comentario fuera de tema, solicitud de borrado de cuenta"
  }
 }
