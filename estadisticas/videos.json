@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-26T17:49:50Z",
+ "leido": "2026-12-26T18:00:33Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 85,
@@ -1001,7 +1001,7 @@
   "8UMyOqTxvG4": {
    "titulo": "🎡☕👑 Tienes 3 segundos: adivina el país #shorts",
    "visible": "public",
-   "vistas": 981,
+   "vistas": 980,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -1049,7 +1049,7 @@
   "lwaEllMuGxY": {
    "titulo": "🪆❄️🩰 Tienes 3 segundos: adivina el país #shorts",
    "visible": "public",
-   "vistas": 535,
+   "vistas": 534,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -1065,7 +1065,7 @@
   "PKkk1OnIX54": {
    "titulo": "🚁🦖🏝️ Esta es de nivel experto 🎬 #shorts",
    "visible": "public",
-   "vistas": 630,
+   "vistas": 620,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -1081,10 +1081,20 @@
   "LT_gnvBXeSE": {
    "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
    "visible": "public",
-   "vistas": 644,
+   "vistas": 655,
    "likes": 7,
-   "comentarios": 0,
-   "ultimos": []
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@CeliCriollo",
+     "texto": "Yo ya terminé todas pero como no pusiste opciones nadie comentó Jajaja Eres un burro",
+     "likes": 1,
+     "fecha": "2026-12-26T17:56:44Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "3285f6b7SJY": {
    "titulo": "🤫👽👂 ¿Puedes con la última? 🎬 #shorts",
@@ -1097,7 +1107,7 @@
   "W9Y2tk8Tfj0": {
    "titulo": "🍵🐘🛕 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
-   "vistas": 116,
+   "vistas": 124,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
