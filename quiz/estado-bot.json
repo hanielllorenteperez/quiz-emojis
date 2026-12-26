@@ -231,6 +231,7 @@
   "serie:Breaking Bad",
   "serie:Brooklyn Nine-Nine",
   "serie:Chernobyl",
+  "serie:Cómo conocí a tu madre",
   "serie:Danny Phantom",
   "serie:Dark",
   "serie:Demon Slayer",
@@ -1783,6 +1784,42 @@
    "url": "https://youtube.com/shorts/Nw0fDG7kA-4",
    "modo": "programado",
    "publica": "2026-12-27T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261226-1556-1",
+   "fecha": "2026-12-26T16:00:10.000Z",
+   "tema": "país",
+   "palabras": [
+    "Italia",
+    "Turquía",
+    "Singapur",
+    "Mongolia"
+   ],
+   "titulo": "🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts",
+   "url": "https://youtube.com/shorts/fjmbSMEQM5c",
+   "modo": "programado",
+   "publica": "2026-12-27T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261226-1556-2",
+   "fecha": "2026-12-26T16:00:14.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Stranger Things",
+    "Paw Patrol",
+    "Las chicas superpoderosas",
+    "Cómo conocí a tu madre",
+    "The Office",
+    "The Bear"
+   ],
+   "titulo": "👨💛☂️ Sin opciones: ¿qué serie es? 📺 #shorts",
+   "url": "https://youtube.com/shorts/KAY7pY4XrYs",
+   "modo": "programado",
+   "publica": "2026-12-27T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }

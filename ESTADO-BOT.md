@@ -137,3 +137,7 @@
 - ⚽🥩🧉 Tienes 3 segundos: adivina el país #shorts → https://youtube.com/shorts/uyl_0mYr5Ig (público el 2026-12-26T20:30:00.000Z UTC)
 - 4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts → https://youtube.com/shorts/y42znm1OMVk (público el 2026-12-26T23:00:00.000Z UTC)
 - 🎸🔥👦 ¿Puedes con la última? 🎬 #shorts → https://youtube.com/shorts/Nw0fDG7kA-4 (público el 2026-12-27T01:30:00.000Z UTC)
+
+### 2026-12-26 16:00 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/51971494089)
+- 🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts → https://youtube.com/shorts/fjmbSMEQM5c (público el 2026-12-27T13:00:00.000Z UTC)
+- 👨💛☂️ Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/KAY7pY4XrYs (público el 2026-12-27T15:30:00.000Z UTC)
