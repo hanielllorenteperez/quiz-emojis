@@ -1,8 +1,12 @@
-Resumen del bot de comentarios (2026-12-26)
+Resumen del bot de comentarios (2026-12-27)
 
-## 💬 Respondidos (0)
+## 💬 Respondidos (2)
 
+- **@jennycruz7639** en «🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts»: _Tres la ultima bien_ — [ver](https://www.youtube.com/watch?v=fjmbSMEQM5c&lc=UgwiPfRB7dM4xFK9JrV4AaABAg)
+  - ➜ ¡Casi perfecto, 3/4! 🎉
+- **@jennycruz7639** en «🎸🔥👦 ¿Puedes con la última? 🎬 #shorts»: _La ultma_ — [ver](https://www.youtube.com/watch?v=Nw0fDG7kA-4&lc=Ugxb_LCLehz9MOW8lp14AaABAg)
+  - ➜ La última era Luca 🎬
 
 ## 🗑️ Ignorados (1)
 
-- **@CeliCriollo** en «Modo difícil 📺: adivina la serie sin ayuda #shorts»: _Yo ya terminé todas pero como no pusiste opciones nadie comentó Jajaja Eres un burro_ — [ver](https://www.youtube.com/watch?v=LT_gnvBXeSE&lc=UgwqUGE3p8yDye3FeGd4AaABAg) (insulto)
+- **@normaozunarodriguez** en «🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts»: _Sos_ — [ver](https://www.youtube.com/watch?v=fjmbSMEQM5c&lc=UgxVJneIplpgcY5S-g14AaABAg) (Comentario sin contenido relevante)

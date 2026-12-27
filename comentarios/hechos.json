@@ -258,5 +258,22 @@
   "accion": "ignorado",
   "fecha": "2026-12-26",
   "motivo": "insulto"
+ },
+ "UgwiPfRB7dM4xFK9JrV4AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-27",
+  "texto": "¡Casi perfecto, 3/4! 🎉",
+  "autor": "@jennycruz7639"
+ },
+ "Ugxb_LCLehz9MOW8lp14AaABAg": {
+  "accion": "respondido",
+  "fecha": "2026-12-27",
+  "texto": "La última era Luca 🎬",
+  "autor": "@jennycruz7639"
+ },
+ "UgxVJneIplpgcY5S-g14AaABAg": {
+  "accion": "ignorado",
+  "fecha": "2026-12-27",
+  "motivo": "Comentario sin contenido relevante"
  }
 }
