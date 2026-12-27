@@ -2,19 +2,10 @@
  "fecha": "2026-12-27",
  "responder": [
   {
-   "id": "UgwiPfRB7dM4xFK9JrV4AaABAg",
-   "texto": "¡Casi perfecto, 3/4! 🎉"
-  },
-  {
-   "id": "Ugxb_LCLehz9MOW8lp14AaABAg",
-   "texto": "La última era Luca 🎬"
+   "id": "Ugzr6sf1zv7WVQwuiZZ4AaABAg",
+   "texto": "¡Gracias! 😊"
   }
  ],
  "avisar": [],
- "ignorar": [
-  {
-   "id": "UgxVJneIplpgcY5S-g14AaABAg",
-   "motivo": "Comentario sin contenido relevante"
-  }
- ]
+ "ignorar": []
 }
