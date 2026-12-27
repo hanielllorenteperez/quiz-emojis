@@ -141,3 +141,11 @@
 ### 2026-12-26 16:00 UTC · pedidos 2 · montados 2 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/51971494089)
 - 🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts → https://youtube.com/shorts/fjmbSMEQM5c (público el 2026-12-27T13:00:00.000Z UTC)
 - 👨💛☂️ Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/KAY7pY4XrYs (público el 2026-12-27T15:30:00.000Z UTC)
+
+### 2026-12-27 00:27 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/52030278483)
+- 🎈🤡2️⃣ ¿Puedes con la última? 🎬 #shorts → https://youtube.com/shorts/MsjwIdvwV_8 (público el 2026-12-27T18:00:00.000Z UTC)
+- 6 países escondidos en emojis 🌍 #shorts → https://youtube.com/shorts/2wmO-eIavU8 (público el 2026-12-27T20:30:00.000Z UTC)
+- 4 series escondidas y ninguna pista ⛏️🕳️⏳ #shorts → https://youtube.com/shorts/VEL2MXiiz6A (público el 2026-12-27T23:00:00.000Z UTC)
+- De 👗👛💖 a 🐜🐝🔬: reto de películas 🎬 #shorts → https://youtube.com/shorts/qiedRKyIGZs (público el 2026-12-28T01:30:00.000Z UTC)
+- ⌚🧀🏔️ Empieza fácil… y acaba en 🌊🏰🐴 #shorts → https://youtube.com/shorts/-rHXGsI8H7Y (público el 2026-12-28T13:00:00.000Z UTC)
+- 🦆💰🏊 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/2uqz6va6RME (público el 2026-12-28T15:30:00.000Z UTC)
