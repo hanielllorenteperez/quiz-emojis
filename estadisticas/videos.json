@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T14:27:51Z",
+ "leido": "2026-12-27T19:59:14Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 86,
   "suscriptores_ocultos": false,
-  "vistas": 67436,
-  "videos": 85
+  "vistas": 68342,
+  "videos": 87
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -1025,7 +1025,7 @@
   "HwbhcS2T9rg": {
    "titulo": "De 🦙⛰️🏯 a 🍵🐘🛕: reto de países 🌍 #shorts",
    "visible": "public",
-   "vistas": 311,
+   "vistas": 312,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1049,7 +1049,7 @@
   "lwaEllMuGxY": {
    "titulo": "🪆❄️🩰 Tienes 3 segundos: adivina el país #shorts",
    "visible": "public",
-   "vistas": 541,
+   "vistas": 543,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -1065,7 +1065,7 @@
   "PKkk1OnIX54": {
    "titulo": "🚁🦖🏝️ Esta es de nivel experto 🎬 #shorts",
    "visible": "public",
-   "vistas": 729,
+   "vistas": 746,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -1081,7 +1081,7 @@
   "LT_gnvBXeSE": {
    "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
    "visible": "public",
-   "vistas": 916,
+   "vistas": 921,
    "likes": 7,
    "comentarios": 1,
    "ultimos": [
@@ -1107,7 +1107,7 @@
   "W9Y2tk8Tfj0": {
    "titulo": "🍵🐘🛕 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
-   "vistas": 779,
+   "vistas": 775,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1123,7 +1123,7 @@
   "0-V2MiPG9ng": {
    "titulo": "🚢🧊💔 Empieza fácil… y acaba en 🐜🐝🔬 #shorts",
    "visible": "public",
-   "vistas": 750,
+   "vistas": 751,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -1139,17 +1139,17 @@
   "y42znm1OMVk": {
    "titulo": "4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts",
    "visible": "public",
-   "vistas": 391,
-   "likes": 12,
+   "vistas": 506,
+   "likes": 14,
    "comentarios": 0,
    "ultimos": []
   },
   "Nw0fDG7kA-4": {
    "titulo": "🎸🔥👦 ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 224,
-   "likes": 7,
-   "comentarios": 1,
+   "vistas": 316,
+   "likes": 10,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@jennycruz7639",
@@ -1157,22 +1157,50 @@
      "likes": 0,
      "fecha": "2026-12-27T02:44:02Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "La última era Luca 🎬"
     }
    ]
   },
   "fjmbSMEQM5c": {
    "titulo": "🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts",
    "visible": "public",
-   "vistas": 9,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 298,
+   "likes": 5,
+   "comentarios": 5,
+   "ultimos": [
+    {
+     "autor": "@MariaAvellan-us6yf",
+     "texto": "Todas ❤",
+     "likes": 0,
+     "fecha": "2026-12-27T18:00:28Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Gracias! 😊"
+    },
+    {
+     "autor": "@jennycruz7639",
+     "texto": "Tres la ultima bien",
+     "likes": 0,
+     "fecha": "2026-12-27T16:14:30Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Casi perfecto, 3/4! 🎉"
+    },
+    {
+     "autor": "@normaozunarodriguez",
+     "texto": "Sos",
+     "likes": 0,
+     "fecha": "2026-12-27T15:46:10Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "KAY7pY4XrYs": {
    "titulo": "👨💛☂️ Sin opciones: ¿qué serie es? 📺 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1180,8 +1208,8 @@
   },
   "MsjwIdvwV_8": {
    "titulo": "🎈🤡2️⃣ ¿Puedes con la última? 🎬 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 132,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
