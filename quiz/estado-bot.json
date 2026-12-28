@@ -48,6 +48,7 @@
   "país:Italia",
   "país:Jamaica",
   "país:Japón",
+  "país:Jordania",
   "país:Kenia",
   "país:Laos",
   "país:Liechtenstein",
@@ -105,6 +106,7 @@
   "película:Casper",
   "película:Charlie y la fábrica de chocolate",
   "película:Coco",
+  "película:Crepúsculo",
   "película:Cruella",
   "película:Cómo entrenar a tu dragón",
   "película:Deadpool",
@@ -129,6 +131,7 @@
   "película:El monstruo marino",
   "película:El mundo perdido",
   "película:El origen",
+  "película:El padrino",
   "película:El pianista",
   "película:El planeta de los simios",
   "película:El proyecto de la bruja de Blair",
@@ -169,6 +172,7 @@
   "película:La cámara secreta",
   "película:La guerra de las galaxias",
   "película:La momia",
+  "película:La princesa y el sapo",
   "película:La sirenita",
   "película:La vida secreta de tus mascotas",
   "película:Las Tortugas Ninja",
@@ -179,11 +183,13 @@
   "película:Los Increíbles",
   "película:Los Minions",
   "película:Los Superpets",
+  "película:Los juegos del hambre",
   "película:Los pájaros",
   "película:Luca",
   "película:Matrix",
   "película:Maze Runner",
   "película:Misión imposible",
+  "película:Misión rescate",
   "película:Moana",
   "película:Monsters, Inc.",
   "película:Mufasa",
@@ -1936,6 +1942,114 @@
    "url": "https://youtube.com/shorts/2uqz6va6RME",
    "modo": "programado",
    "publica": "2026-12-28T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261228-0028-1",
+   "fecha": "2026-12-28T00:36:14.000Z",
+   "tema": "película",
+   "palabras": [
+    "Coco",
+    "Crepúsculo",
+    "El padrino",
+    "El pianista"
+   ],
+   "titulo": "🐺🌕🧛 Tienes 3 segundos: adivina la película #shorts",
+   "url": "https://youtube.com/shorts/y2iCN_o7eYQ",
+   "modo": "programado",
+   "publica": "2026-12-28T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261228-0028-2",
+   "fecha": "2026-12-28T00:36:17.000Z",
+   "tema": "país",
+   "palabras": [
+    "Colombia",
+    "Australia",
+    "Alemania",
+    "Paraguay",
+    "Jordania",
+    "Mongolia"
+   ],
+   "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
+   "url": "https://youtube.com/shorts/L6tpyRCviOE",
+   "modo": "programado",
+   "publica": "2026-12-28T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261228-0028-3",
+   "fecha": "2026-12-28T00:36:19.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Tom y Jerry",
+    "The Big Bang Theory",
+    "Suits",
+    "The Resident"
+   ],
+   "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
+   "url": "https://youtube.com/shorts/j7wF4c58S3Q",
+   "modo": "programado",
+   "publica": "2026-12-28T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261228-0028-4",
+   "fecha": "2026-12-28T00:36:22.000Z",
+   "tema": "película",
+   "palabras": [
+    "Spider-Man",
+    "Up",
+    "La princesa y el sapo",
+    "Los juegos del hambre",
+    "Misión rescate",
+    "Los pájaros"
+   ],
+   "titulo": "👴🎈🏠 Tienes 3 segundos: adivina la película #shorts",
+   "url": "https://youtube.com/shorts/hL3EvYBVEhk",
+   "modo": "programado",
+   "publica": "2026-12-29T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261228-0028-5",
+   "fecha": "2026-12-28T00:36:25.000Z",
+   "tema": "país",
+   "palabras": [
+    "Argentina",
+    "Reino Unido",
+    "Costa Rica",
+    "Estonia"
+   ],
+   "titulo": "🦥🌋🏖️ + 5 países más para adivinar 🌍 #shorts",
+   "url": "https://youtube.com/shorts/_pyneRJohpU",
+   "modo": "programado",
+   "publica": "2026-12-29T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261228-0028-6",
+   "fecha": "2026-12-28T00:36:27.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Dora la exploradora",
+    "Stranger Things",
+    "Vikingos",
+    "Alvin y las ardillas",
+    "The Last of Us",
+    "Dark"
+   ],
+   "titulo": "🐿️🌰🧒 Sin opciones: ¿qué serie es? 📺 #shorts",
+   "url": "https://youtube.com/shorts/niGwdBVuOS0",
+   "modo": "programado",
+   "publica": "2026-12-29T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }
