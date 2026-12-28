@@ -1,6 +1,22 @@
 {
- "leido": "2026-12-28 01:39 UTC",
+ "leido": "2026-12-28 21:41 UTC",
  "max_respuestas_hoy": 20,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "2wmO-eIavU8": {
+   "titulo": "6 países escondidos en emojis 🌍 #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. 🍕🍝🏛️ → Italia\n2. 🌮🌵🎺 → México\n3. 🍁🏒🦫 → Canadá\n4. 🏖️🍹🏝️ → República Dominicana\n5. 🌋🏄🌊 → El Salvador\n6. 🌲🐻🏰 → Eslovenia\n\n#emojis #quiz #adivina #shorts\n\nMúsica: «Monkeys Spinning Monkeys» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "UgyL7FcxKJgi2BSi9Up4AaABAg",
+   "video": "2wmO-eIavU8",
+   "autor": "@jennycruz7639",
+   "texto": "3/5",
+   "me_gusta": 0,
+   "fecha": "2026-12-28T16:41:19Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "6 países escondidos en emojis 🌍 #shorts"
+  }
+ ]
 }
