@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T20:36:13Z",
+ "leido": "2026-12-28T01:39:58Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 86,
+  "suscriptores": 88,
   "suscriptores_ocultos": false,
   "vistas": 68342,
-  "videos": 88
+  "videos": 90
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -1001,7 +1001,7 @@
   "8UMyOqTxvG4": {
    "titulo": "🎡☕👑 Tienes 3 segundos: adivina el país #shorts",
    "visible": "public",
-   "vistas": 987,
+   "vistas": 990,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -1025,7 +1025,7 @@
   "HwbhcS2T9rg": {
    "titulo": "De 🦙⛰️🏯 a 🍵🐘🛕: reto de países 🌍 #shorts",
    "visible": "public",
-   "vistas": 312,
+   "vistas": 313,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1033,7 +1033,7 @@
   "O1H9W0dfljQ": {
    "titulo": "¿Te atreves sin opciones? 🕵️🧠🐶 📺 #shorts",
    "visible": "public",
-   "vistas": 1025,
+   "vistas": 1026,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -1065,7 +1065,7 @@
   "PKkk1OnIX54": {
    "titulo": "🚁🦖🏝️ Esta es de nivel experto 🎬 #shorts",
    "visible": "public",
-   "vistas": 746,
+   "vistas": 748,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -1108,7 +1108,7 @@
    "titulo": "🍵🐘🛕 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
    "vistas": 776,
-   "likes": 6,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1139,16 +1139,16 @@
   "y42znm1OMVk": {
    "titulo": "4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts",
    "visible": "public",
-   "vistas": 506,
-   "likes": 14,
+   "vistas": 741,
+   "likes": 15,
    "comentarios": 0,
    "ultimos": []
   },
   "Nw0fDG7kA-4": {
    "titulo": "🎸🔥👦 ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 317,
-   "likes": 10,
+   "vistas": 472,
+   "likes": 14,
    "comentarios": 2,
    "ultimos": [
     {
@@ -1165,8 +1165,8 @@
   "fjmbSMEQM5c": {
    "titulo": "🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts",
    "visible": "public",
-   "vistas": 342,
-   "likes": 5,
+   "vistas": 681,
+   "likes": 12,
    "comentarios": 5,
    "ultimos": [
     {
@@ -1209,30 +1209,30 @@
   "MsjwIdvwV_8": {
    "titulo": "🎈🤡2️⃣ ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 189,
-   "likes": 0,
+   "vistas": 635,
+   "likes": 7,
    "comentarios": 0,
    "ultimos": []
   },
   "2wmO-eIavU8": {
    "titulo": "6 países escondidos en emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 2,
-   "likes": 0,
+   "vistas": 300,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "VEL2MXiiz6A": {
    "titulo": "4 series escondidas y ninguna pista ⛏️🕳️⏳ #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 57,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "qiedRKyIGZs": {
    "titulo": "De 👗👛💖 a 🐜🐝🔬: reto de películas 🎬 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1248,6 +1248,54 @@
   },
   "2uqz6va6RME": {
    "titulo": "🦆💰🏊 Sin opciones: ¿qué serie es? 📺 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "y2iCN_o7eYQ": {
+   "titulo": "🐺🌕🧛 Tienes 3 segundos: adivina la película #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "L6tpyRCviOE": {
+   "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "j7wF4c58S3Q": {
+   "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "hL3EvYBVEhk": {
+   "titulo": "👴🎈🏠 Tienes 3 segundos: adivina la película #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "_pyneRJohpU": {
+   "titulo": "🦥🌋🏖️ + 5 países más para adivinar 🌍 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "niGwdBVuOS0": {
+   "titulo": "🐿️🌰🧒 Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
