@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-28T12:57:54Z",
+ "leido": "2026-12-28T22:56:52Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 89,
+  "suscriptores": 91,
   "suscriptores_ocultos": false,
-  "vistas": 70921,
-  "videos": 90
+  "vistas": 72015,
+  "videos": 94
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -993,7 +993,7 @@
   "3JPqeOQvCSQ": {
    "titulo": "¿Reconoces la película en 🏹👧🐻? 🎬 #shorts",
    "visible": "public",
-   "vistas": 834,
+   "vistas": 835,
    "likes": 18,
    "comentarios": 0,
    "ultimos": []
@@ -1025,7 +1025,7 @@
   "HwbhcS2T9rg": {
    "titulo": "De 🦙⛰️🏯 a 🍵🐘🛕: reto de países 🌍 #shorts",
    "visible": "public",
-   "vistas": 313,
+   "vistas": 315,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1033,7 +1033,7 @@
   "O1H9W0dfljQ": {
    "titulo": "¿Te atreves sin opciones? 🕵️🧠🐶 📺 #shorts",
    "visible": "public",
-   "vistas": 1027,
+   "vistas": 1029,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -1065,7 +1065,7 @@
   "PKkk1OnIX54": {
    "titulo": "🚁🦖🏝️ Esta es de nivel experto 🎬 #shorts",
    "visible": "public",
-   "vistas": 748,
+   "vistas": 749,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -1107,7 +1107,7 @@
   "W9Y2tk8Tfj0": {
    "titulo": "🍵🐘🛕 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
-   "vistas": 840,
+   "vistas": 841,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -1123,7 +1123,7 @@
   "0-V2MiPG9ng": {
    "titulo": "🚢🧊💔 Empieza fácil… y acaba en 🐜🐝🔬 #shorts",
    "visible": "public",
-   "vistas": 752,
+   "vistas": 753,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -1139,7 +1139,7 @@
   "y42znm1OMVk": {
    "titulo": "4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts",
    "visible": "public",
-   "vistas": 832,
+   "vistas": 850,
    "likes": 16,
    "comentarios": 0,
    "ultimos": []
@@ -1147,8 +1147,8 @@
   "Nw0fDG7kA-4": {
    "titulo": "🎸🔥👦 ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 582,
-   "likes": 14,
+   "vistas": 633,
+   "likes": 17,
    "comentarios": 2,
    "ultimos": [
     {
@@ -1201,7 +1201,7 @@
   "KAY7pY4XrYs": {
    "titulo": "👨💛☂️ Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "public",
-   "vistas": 1,
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1209,7 +1209,7 @@
   "MsjwIdvwV_8": {
    "titulo": "🎈🤡2️⃣ ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 828,
+   "vistas": 826,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1217,15 +1217,25 @@
   "2wmO-eIavU8": {
    "titulo": "6 países escondidos en emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 447,
-   "likes": 1,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 559,
+   "likes": 3,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@jennycruz7639",
+     "texto": "3/5",
+     "likes": 0,
+     "fecha": "2026-12-28T16:41:19Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Buen intento, 3 de 5! 🎉"
+    }
+   ]
   },
   "VEL2MXiiz6A": {
    "titulo": "4 series escondidas y ninguna pista ⛏️🕳️⏳ #shorts",
    "visible": "public",
-   "vistas": 84,
+   "vistas": 83,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1240,15 +1250,15 @@
   },
   "-rHXGsI8H7Y": {
    "titulo": "⌚🧀🏔️ Empieza fácil… y acaba en 🌊🏰🐴 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 226,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "2uqz6va6RME": {
    "titulo": "🦆💰🏊 Sin opciones: ¿qué serie es? 📺 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1256,17 +1266,17 @@
   },
   "y2iCN_o7eYQ": {
    "titulo": "🐺🌕🧛 Tienes 3 segundos: adivina la película #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 361,
+   "likes": 9,
    "comentarios": 0,
    "ultimos": []
   },
   "L6tpyRCviOE": {
    "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 66,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
