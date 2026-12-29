@@ -1,6 +1,8 @@
-Resumen del bot de comentarios (2026-12-28)
+Resumen del bot de comentarios (2026-12-29)
 
-## 💬 Respondidos (1)
+## 💬 Respondidos (0)
 
-- **@jennycruz7639** en «6 países escondidos en emojis 🌍 #shorts»: _3/5_ — [ver](https://www.youtube.com/watch?v=2wmO-eIavU8&lc=UgyL7FcxKJgi2BSi9Up4AaABAg)
-  - ➜ ¡Buen intento, 3 de 5! 🎉
+
+## 🗑️ Ignorados (1)
+
+- **@lagallina123-posi** en «⌚🧀🏔️ Empieza fácil… y acaba en 🌊🏰🐴 #shorts»: _El Vaticano diciendo por fin soy grande_ — [ver](https://www.youtube.com/watch?v=-rHXGsI8H7Y&lc=Ugw32_m7Fl4yvN3GArF4AaABAg) (Comentario fuera de tema)

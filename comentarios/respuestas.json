@@ -1,11 +1,11 @@
 {
- "fecha": "2026-12-28",
- "responder": [
-  {
-   "id": "UgyL7FcxKJgi2BSi9Up4AaABAg",
-   "texto": "¡Buen intento, 3 de 5! 🎉"
-  }
- ],
+ "fecha": "2026-12-29",
+ "responder": [],
  "avisar": [],
- "ignorar": []
+ "ignorar": [
+  {
+   "id": "Ugw32_m7Fl4yvN3GArF4AaABAg",
+   "motivo": "Comentario fuera de tema"
+  }
+ ]
 }
