@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T17:55:09Z",
+ "leido": "2026-12-29T23:54:56Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 94,
+  "suscriptores": 95,
   "suscriptores_ocultos": false,
   "vistas": 74346,
-  "videos": 98
+  "videos": 101
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -1140,7 +1140,7 @@
    "titulo": "4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts",
    "visible": "public",
    "vistas": 865,
-   "likes": 16,
+   "likes": 17,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1165,8 +1165,8 @@
   "fjmbSMEQM5c": {
    "titulo": "🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts",
    "visible": "public",
-   "vistas": 797,
-   "likes": 12,
+   "vistas": 799,
+   "likes": 13,
    "comentarios": 5,
    "ultimos": [
     {
@@ -1209,7 +1209,7 @@
   "MsjwIdvwV_8": {
    "titulo": "🎈🤡2️⃣ ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 985,
+   "vistas": 986,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1217,7 +1217,7 @@
   "2wmO-eIavU8": {
    "titulo": "6 países escondidos en emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 646,
+   "vistas": 681,
    "likes": 5,
    "comentarios": 2,
    "ultimos": [
@@ -1235,7 +1235,7 @@
   "VEL2MXiiz6A": {
    "titulo": "4 series escondidas y ninguna pista ⛏️🕳️⏳ #shorts",
    "visible": "public",
-   "vistas": 99,
+   "vistas": 100,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1251,8 +1251,8 @@
   "-rHXGsI8H7Y": {
    "titulo": "⌚🧀🏔️ Empieza fácil… y acaba en 🌊🏰🐴 #shorts",
    "visible": "public",
-   "vistas": 494,
-   "likes": 8,
+   "vistas": 580,
+   "likes": 10,
    "comentarios": 1,
    "ultimos": [
     {
@@ -1277,7 +1277,7 @@
   "y2iCN_o7eYQ": {
    "titulo": "🐺🌕🧛 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 754,
+   "vistas": 756,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -1285,31 +1285,41 @@
   "L6tpyRCviOE": {
    "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
    "visible": "public",
-   "vistas": 174,
-   "likes": 3,
+   "vistas": 258,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "j7wF4c58S3Q": {
    "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
    "visible": "public",
-   "vistas": 376,
-   "likes": 3,
-   "comentarios": 0,
-   "ultimos": []
+   "vistas": 807,
+   "likes": 7,
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@VALENTINAELIZABETHZARACHO",
+     "texto": "La primera tom y jerry\nLa segun the big bang theory\nLa tercera suits\nY la cuarta the resident",
+     "likes": 0,
+     "fecha": "2026-12-29T21:12:29Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Exacto, acertaste todas! 🎬"
+    }
+   ]
   },
   "hL3EvYBVEhk": {
    "titulo": "👴🎈🏠 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 121,
-   "likes": 1,
+   "vistas": 482,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "_pyneRJohpU": {
    "titulo": "🦥🌋🏖️ + 5 países más para adivinar 🌍 #shorts",
    "visible": "public",
-   "vistas": 747,
+   "vistas": 906,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -1324,23 +1334,23 @@
   },
   "-Ep0I8xahMY": {
    "titulo": "4 películas escondidas en emojis 🎬 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 176,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "gY5oZNn0CYM": {
    "titulo": "Adivina el país con emojis 🌍 ¿Llegas a la 6? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "QpHdg4XjIh4": {
    "titulo": "¿Te atreves sin opciones? 💊💵🌿 📺 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
