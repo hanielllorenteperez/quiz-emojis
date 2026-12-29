@@ -157,3 +157,11 @@
 - 👴🎈🏠 Tienes 3 segundos: adivina la película #shorts → https://youtube.com/shorts/hL3EvYBVEhk (público el 2026-12-29T01:30:00.000Z UTC)
 - 🦥🌋🏖️ + 5 países más para adivinar 🌍 #shorts → https://youtube.com/shorts/_pyneRJohpU (público el 2026-12-29T13:00:00.000Z UTC)
 - 🐿️🌰🧒 Sin opciones: ¿qué serie es? 📺 #shorts → https://youtube.com/shorts/niGwdBVuOS0 (público el 2026-12-29T15:30:00.000Z UTC)
+
+### 2026-12-29 00:49 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/52418387499)
+- 4 películas escondidas en emojis 🎬 #shorts → https://youtube.com/shorts/-Ep0I8xahMY (público el 2026-12-29T18:00:00.000Z UTC)
+- Adivina el país con emojis 🌍 ¿Llegas a la 6? #shorts → https://youtube.com/shorts/gY5oZNn0CYM (público el 2026-12-29T20:30:00.000Z UTC)
+- ¿Te atreves sin opciones? 💊💵🌿 📺 #shorts → https://youtube.com/shorts/QpHdg4XjIh4 (público el 2026-12-29T23:00:00.000Z UTC)
+- 🚁🦖🏝️ ¿Puedes con la última? 🎬 #shorts → https://youtube.com/shorts/9DL0bPCnzvs (público el 2026-12-30T01:30:00.000Z UTC)
+- ¿Reconoces el país en 🍺🏰🕰️? 🌍 #shorts → https://youtube.com/shorts/_O87lScnrhU (público el 2026-12-30T13:00:00.000Z UTC)
+- 6 series escondidas y ninguna pista 💍🏔️🧝 #shorts → https://youtube.com/shorts/i4SNS7q1tJM (público el 2026-12-30T15:30:00.000Z UTC)

@@ -63,6 +63,7 @@
   "país:Mónaco",
   "país:Nepal",
   "país:Nicaragua",
+  "país:Nigeria",
   "país:Noruega",
   "país:Nueva Zelanda",
   "país:Panamá",
@@ -163,6 +164,7 @@
   "película:Jurassic Park",
   "película:Jurassic Park 3",
   "película:Jurassic World",
+  "película:Karate Kid",
   "película:King Kong",
   "película:Kung Fu Panda",
   "película:Kung Fu Panda 2",
@@ -170,6 +172,7 @@
   "película:La La Land",
   "película:La bella y la bestia",
   "película:La cámara secreta",
+  "película:La era del hielo",
   "película:La guerra de las galaxias",
   "película:La momia",
   "película:La princesa y el sapo",
@@ -196,6 +199,7 @@
   "película:Mujer Maravilla",
   "película:Náufrago",
   "película:Oppenheimer",
+  "película:Paddington",
   "película:Pantera Negra",
   "película:Pinocho",
   "película:Piratas del Caribe",
@@ -210,6 +214,7 @@
   "película:Rocky",
   "película:Rápidos y furiosos",
   "película:Shrek",
+  "película:Siempre a tu lado",
   "película:Sing",
   "película:Sing 2",
   "película:Sonic",
@@ -2050,6 +2055,114 @@
    "url": "https://youtube.com/shorts/niGwdBVuOS0",
    "modo": "programado",
    "publica": "2026-12-29T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261229-0038-1",
+   "fecha": "2026-12-29T00:49:17.000Z",
+   "tema": "película",
+   "palabras": [
+    "Buscando a Nemo",
+    "Karate Kid",
+    "Paddington",
+    "La cámara secreta"
+   ],
+   "titulo": "4 películas escondidas en emojis 🎬 #shorts",
+   "url": "https://youtube.com/shorts/-Ep0I8xahMY",
+   "modo": "programado",
+   "publica": "2026-12-29T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261229-0038-2",
+   "fecha": "2026-12-29T00:49:20.000Z",
+   "tema": "país",
+   "palabras": [
+    "España",
+    "Japón",
+    "India",
+    "Marruecos",
+    "Nigeria",
+    "Ruanda"
+   ],
+   "titulo": "Adivina el país con emojis 🌍 ¿Llegas a la 6? #shorts",
+   "url": "https://youtube.com/shorts/gY5oZNn0CYM",
+   "modo": "programado",
+   "publica": "2026-12-29T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261229-0038-3",
+   "fecha": "2026-12-29T00:49:23.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Peppa Pig",
+    "Vikingos",
+    "Prison Break",
+    "Narcos"
+   ],
+   "titulo": "¿Te atreves sin opciones? 💊💵🌿 📺 #shorts",
+   "url": "https://youtube.com/shorts/QpHdg4XjIh4",
+   "modo": "programado",
+   "publica": "2026-12-29T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261229-0038-4",
+   "fecha": "2026-12-29T00:49:26.000Z",
+   "tema": "película",
+   "palabras": [
+    "Jurassic World",
+    "Moana",
+    "Flash",
+    "La era del hielo",
+    "Siempre a tu lado",
+    "Jurassic Park 3"
+   ],
+   "titulo": "🚁🦖🏝️ ¿Puedes con la última? 🎬 #shorts",
+   "url": "https://youtube.com/shorts/9DL0bPCnzvs",
+   "modo": "programado",
+   "publica": "2026-12-30T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261229-0038-5",
+   "fecha": "2026-12-29T00:49:28.000Z",
+   "tema": "país",
+   "palabras": [
+    "Cuba",
+    "Alemania",
+    "República Checa",
+    "Nepal"
+   ],
+   "titulo": "¿Reconoces el país en 🍺🏰🕰️? 🌍 #shorts",
+   "url": "https://youtube.com/shorts/_O87lScnrhU",
+   "modo": "programado",
+   "publica": "2026-12-30T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261229-0038-6",
+   "fecha": "2026-12-29T00:49:31.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Naruto",
+    "Stranger Things",
+    "Los Padrinos Mágicos",
+    "Los expedientes secretos X",
+    "Los anillos de poder",
+    "The Bear"
+   ],
+   "titulo": "6 series escondidas y ninguna pista 💍🏔️🧝 #shorts",
+   "url": "https://youtube.com/shorts/i4SNS7q1tJM",
+   "modo": "programado",
+   "publica": "2026-12-30T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }
