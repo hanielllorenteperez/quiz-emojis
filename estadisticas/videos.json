@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T17:38:20Z",
+ "leido": "2026-12-30T23:59:13Z",
  "canal": {
   "nombre": "Emoji Quiz",
-  "suscriptores": 94,
+  "suscriptores": 95,
   "suscriptores_ocultos": false,
   "vistas": 77314,
-  "videos": 104
+  "videos": 107
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -159,7 +159,7 @@
   "i5zy9cfL7tI": {
    "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
    "visible": "public",
-   "vistas": 462,
+   "vistas": 463,
    "likes": 6,
    "comentarios": 2,
    "ultimos": [
@@ -1081,7 +1081,7 @@
   "LT_gnvBXeSE": {
    "titulo": "Modo difícil 📺: adivina la serie sin ayuda #shorts",
    "visible": "public",
-   "vistas": 920,
+   "vistas": 921,
    "likes": 7,
    "comentarios": 1,
    "ultimos": [
@@ -1209,7 +1209,7 @@
   "MsjwIdvwV_8": {
    "titulo": "🎈🤡2️⃣ ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 986,
+   "vistas": 985,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1217,7 +1217,7 @@
   "2wmO-eIavU8": {
    "titulo": "6 países escondidos en emojis 🌍 #shorts",
    "visible": "public",
-   "vistas": 681,
+   "vistas": 682,
    "likes": 5,
    "comentarios": 2,
    "ultimos": [
@@ -1277,15 +1277,15 @@
   "y2iCN_o7eYQ": {
    "titulo": "🐺🌕🧛 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 756,
-   "likes": 12,
+   "vistas": 757,
+   "likes": 13,
    "comentarios": 0,
    "ultimos": []
   },
   "L6tpyRCviOE": {
    "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
    "visible": "public",
-   "vistas": 367,
+   "vistas": 368,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1293,7 +1293,7 @@
   "j7wF4c58S3Q": {
    "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
    "visible": "public",
-   "vistas": 852,
+   "vistas": 860,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -1311,7 +1311,7 @@
   "hL3EvYBVEhk": {
    "titulo": "👴🎈🏠 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 721,
+   "vistas": 743,
    "likes": 4,
    "comentarios": 2,
    "ultimos": [
@@ -1345,7 +1345,7 @@
   "-Ep0I8xahMY": {
    "titulo": "4 películas escondidas en emojis 🎬 #shorts",
    "visible": "public",
-   "vistas": 412,
+   "vistas": 541,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1361,7 +1361,7 @@
   "QpHdg4XjIh4": {
    "titulo": "¿Te atreves sin opciones? 💊💵🌿 📺 #shorts",
    "visible": "public",
-   "vistas": 143,
+   "vistas": 283,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -1369,7 +1369,7 @@
   "9DL0bPCnzvs": {
    "titulo": "🚁🦖🏝️ ¿Puedes con la última? 🎬 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1377,9 +1377,9 @@
   "_O87lScnrhU": {
    "titulo": "¿Reconoces el país en 🍺🏰🕰️? 🌍 #shorts",
    "visible": "public",
-   "vistas": 78,
-   "likes": 2,
-   "comentarios": 1,
+   "vistas": 244,
+   "likes": 4,
+   "comentarios": 2,
    "ultimos": [
     {
      "autor": "@jennycruz7639",
@@ -1387,30 +1387,30 @@
      "likes": 1,
      "fecha": "2026-12-30T16:58:01Z",
      "nuestro": false,
-     "respondido": false,
-     "respuesta": ""
+     "respondido": true,
+     "respuesta": "¡2 de 4, buen intento! 🎉"
     }
    ]
   },
   "i4SNS7q1tJM": {
    "titulo": "6 series escondidas y ninguna pista 💍🏔️🧝 #shorts",
    "visible": "public",
-   "vistas": 27,
-   "likes": 1,
+   "vistas": 116,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "-ZX68CvEhWU": {
    "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 399,
+   "likes": 5,
    "comentarios": 0,
    "ultimos": []
   },
   "aatV9MsIPZg": {
    "titulo": "🍵🐘🛕 ¿Puedes con la última? 🌍 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1418,8 +1418,8 @@
   },
   "6EDDQyu65U8": {
    "titulo": "💊💵🌿 Sin opciones: ¿qué serie es? 📺 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
