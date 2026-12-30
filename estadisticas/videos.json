@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T07:50:51Z",
+ "leido": "2026-12-30T17:16:11Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 94,
   "suscriptores_ocultos": false,
-  "vistas": 76562,
-  "videos": 102
+  "vistas": 77314,
+  "videos": 104
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -1139,7 +1139,7 @@
   "y42znm1OMVk": {
    "titulo": "4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts",
    "visible": "public",
-   "vistas": 866,
+   "vistas": 867,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -1251,7 +1251,7 @@
   "-rHXGsI8H7Y": {
    "titulo": "⌚🧀🏔️ Empieza fácil… y acaba en 🌊🏰🐴 #shorts",
    "visible": "public",
-   "vistas": 678,
+   "vistas": 675,
    "likes": 10,
    "comentarios": 1,
    "ultimos": [
@@ -1285,7 +1285,7 @@
   "L6tpyRCviOE": {
    "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
    "visible": "public",
-   "vistas": 360,
+   "vistas": 367,
    "likes": 6,
    "comentarios": 0,
    "ultimos": []
@@ -1293,7 +1293,7 @@
   "j7wF4c58S3Q": {
    "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
    "visible": "public",
-   "vistas": 823,
+   "vistas": 852,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -1311,7 +1311,7 @@
   "hL3EvYBVEhk": {
    "titulo": "👴🎈🏠 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 717,
+   "vistas": 721,
    "likes": 4,
    "comentarios": 2,
    "ultimos": [
@@ -1345,8 +1345,8 @@
   "-Ep0I8xahMY": {
    "titulo": "4 películas escondidas en emojis 🎬 #shorts",
    "visible": "public",
-   "vistas": 319,
-   "likes": 3,
+   "vistas": 412,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1361,8 +1361,8 @@
   "QpHdg4XjIh4": {
    "titulo": "¿Te atreves sin opciones? 💊💵🌿 📺 #shorts",
    "visible": "public",
-   "vistas": 114,
-   "likes": 0,
+   "vistas": 136,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1376,16 +1376,26 @@
   },
   "_O87lScnrhU": {
    "titulo": "¿Reconoces el país en 🍺🏰🕰️? 🌍 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
-   "comentarios": 0,
-   "ultimos": []
+   "visible": "public",
+   "vistas": 68,
+   "likes": 2,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@jennycruz7639",
+     "texto": "2/4",
+     "likes": 1,
+     "fecha": "2026-12-30T16:58:01Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "i4SNS7q1tJM": {
    "titulo": "6 series escondidas y ninguna pista 💍🏔️🧝 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 1,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
