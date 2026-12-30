@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-30T00:28:55Z",
+ "leido": "2026-12-30T07:12:22Z",
  "canal": {
   "nombre": "Emoji Quiz",
   "suscriptores": 94,
   "suscriptores_ocultos": false,
-  "vistas": 74346,
-  "videos": 101
+  "vistas": 76562,
+  "videos": 102
  },
  "videos": {
   "CR_dHWTKlw8": {
@@ -309,7 +309,7 @@
   "G0ZrA3nhwc8": {
    "titulo": "6 series escondidas y ninguna pista 👻🔫🎒 #shorts",
    "visible": "public",
-   "vistas": 1372,
+   "vistas": 1373,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -636,7 +636,7 @@
   "5VxUSGy_tlo": {
    "titulo": "🐟🐟💭 + 5 películas más para adivinar 🎬 #shorts",
    "visible": "public",
-   "vistas": 1199,
+   "vistas": 1200,
    "likes": 22,
    "comentarios": 0,
    "ultimos": []
@@ -1107,7 +1107,7 @@
   "W9Y2tk8Tfj0": {
    "titulo": "🍵🐘🛕 Esta es de nivel experto 🌍 #shorts",
    "visible": "public",
-   "vistas": 842,
+   "vistas": 843,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -1139,7 +1139,7 @@
   "y42znm1OMVk": {
    "titulo": "4 series escondidas y ninguna pista 🕵️🧠🐶 #shorts",
    "visible": "public",
-   "vistas": 865,
+   "vistas": 866,
    "likes": 17,
    "comentarios": 0,
    "ultimos": []
@@ -1165,7 +1165,7 @@
   "fjmbSMEQM5c": {
    "titulo": "🍕🍝🏛️ Empieza fácil… y acaba en 🏇🎪🛖 #shorts",
    "visible": "public",
-   "vistas": 799,
+   "vistas": 801,
    "likes": 13,
    "comentarios": 5,
    "ultimos": [
@@ -1251,7 +1251,7 @@
   "-rHXGsI8H7Y": {
    "titulo": "⌚🧀🏔️ Empieza fácil… y acaba en 🌊🏰🐴 #shorts",
    "visible": "public",
-   "vistas": 580,
+   "vistas": 678,
    "likes": 10,
    "comentarios": 1,
    "ultimos": [
@@ -1285,15 +1285,15 @@
   "L6tpyRCviOE": {
    "titulo": "🍺🌭🏰 + 5 países más para adivinar 🌍 #shorts",
    "visible": "public",
-   "vistas": 258,
-   "likes": 4,
+   "vistas": 360,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
   "j7wF4c58S3Q": {
    "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
    "visible": "public",
-   "vistas": 807,
+   "vistas": 823,
    "likes": 7,
    "comentarios": 2,
    "ultimos": [
@@ -1311,15 +1311,25 @@
   "hL3EvYBVEhk": {
    "titulo": "👴🎈🏠 Tienes 3 segundos: adivina la película #shorts",
    "visible": "public",
-   "vistas": 529,
+   "vistas": 672,
    "likes": 4,
-   "comentarios": 0,
-   "ultimos": []
+   "comentarios": 2,
+   "ultimos": [
+    {
+     "autor": "@MirellaViada",
+     "texto": "Espiderman",
+     "likes": 0,
+     "fecha": "2026-12-30T00:29:54Z",
+     "nuestro": false,
+     "respondido": true,
+     "respuesta": "¡Exacto, Spider‑Man! 🎬"
+    }
+   ]
   },
   "_pyneRJohpU": {
    "titulo": "🦥🌋🏖️ + 5 países más para adivinar 🌍 #shorts",
    "visible": "public",
-   "vistas": 911,
+   "vistas": 919,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -1335,8 +1345,8 @@
   "-Ep0I8xahMY": {
    "titulo": "4 películas escondidas en emojis 🎬 #shorts",
    "visible": "public",
-   "vistas": 197,
-   "likes": 2,
+   "vistas": 319,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
@@ -1351,14 +1361,14 @@
   "QpHdg4XjIh4": {
    "titulo": "¿Te atreves sin opciones? 💊💵🌿 📺 #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 114,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "9DL0bPCnzvs": {
    "titulo": "🚁🦖🏝️ ¿Puedes con la última? 🎬 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -1374,6 +1384,54 @@
   },
   "i4SNS7q1tJM": {
    "titulo": "6 series escondidas y ninguna pista 💍🏔️🧝 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "-ZX68CvEhWU": {
+   "titulo": "¿Cuánto sabes de películas? Pruébalo con emojis 🎬 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "aatV9MsIPZg": {
+   "titulo": "🍵🐘🛕 ¿Puedes con la última? 🌍 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "6EDDQyu65U8": {
+   "titulo": "💊💵🌿 Sin opciones: ¿qué serie es? 📺 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "T829s8m1lBk": {
+   "titulo": "💇‍♀️🏰🏮 + 5 películas más para adivinar 🎬 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "X1FmrZd4LMo": {
+   "titulo": "🐓⚽🚢 Empieza fácil… y acaba en 🏔️🧗🛕 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "pSIqyu68oUg": {
+   "titulo": "👨‍👩‍👧🦇⚰️ Sin opciones: ¿qué serie es? 📺 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
