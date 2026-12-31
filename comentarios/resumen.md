@@ -1,13 +1,8 @@
-Resumen del bot de comentarios (2026-12-30)
+Resumen del bot de comentarios (2026-12-31)
 
-## 💬 Respondidos (1)
+## 💬 Respondidos (2)
 
-- **@MirellaViada** en «👴🎈🏠 Tienes 3 segundos: adivina la película #shorts»: _Espiderman_ — [ver](https://www.youtube.com/watch?v=hL3EvYBVEhk&lc=UgzcKPEvgPMqaxTIetN4AaABAg)
-  - ➜ ¡Exacto, Spider‑Man! 🎬
-
-### Pasada de las 18:42 UTC
-
-## 💬 Respondidos (1)
-
-- **@jennycruz7639** en «¿Reconoces el país en 🍺🏰🕰️? 🌍 #shorts»: _2/4_ — [ver](https://www.youtube.com/watch?v=_O87lScnrhU&lc=Ugx8v45zP35syur52BV4AaABAg)
-  - ➜ ¡2 de 4, buen intento! 🎉
+- **@JovannyMedina-cm8nh** en «🐓⚽🚢 Empieza fácil… y acaba en 🏔️🧗🛕 #shorts»: _3/4_ — [ver](https://www.youtube.com/watch?v=X1FmrZd4LMo&lc=Ugy2Ae0EGJzrBBQa_l54AaABAg)
+  - ➜ ¡3 de 4, casi perfecto! 🎉
+- **@jennycruz7639** en «🐓⚽🚢 Empieza fácil… y acaba en 🏔️🧗🛕 #shorts»: _3/4_ — [ver](https://www.youtube.com/watch?v=X1FmrZd4LMo&lc=Ugx13R2F0Zj2fAzCQ2N4AaABAg)
+  - ➜ ¡3/4, buen trabajo! 🎉
