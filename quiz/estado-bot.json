@@ -71,6 +71,7 @@
   "país:Paraguay",
   "país:Países Bajos",
   "país:Perú",
+  "país:Polonia",
   "país:Portugal",
   "país:Reino Unido",
   "país:República Checa",
@@ -98,6 +99,7 @@
   "película:Avengers: Infinity War",
   "película:Barbie",
   "película:Batman",
+  "película:Bee Movie",
   "película:Blancanieves",
   "película:Bolt",
   "película:Buscando a Dory",
@@ -149,6 +151,7 @@
   "película:Ford contra Ferrari",
   "película:Forrest Gump",
   "película:Frozen",
+  "película:Frozen 2",
   "película:Guardianes de la galaxia",
   "película:Guerra mundial Z",
   "película:Halloween",
@@ -216,6 +219,7 @@
   "película:RoboCop",
   "película:Rocky",
   "película:Rápidos y furiosos",
+  "película:Sharknado",
   "película:Shrek",
   "película:Siempre a tu lado",
   "película:Sing",
@@ -2275,6 +2279,114 @@
    "url": "https://youtube.com/shorts/pSIqyu68oUg",
    "modo": "programado",
    "publica": "2026-12-31T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261231-0128-1",
+   "fecha": "2026-12-31T01:36:06.000Z",
+   "tema": "película",
+   "palabras": [
+    "Drácula",
+    "Cómo entrenar a tu dragón",
+    "Bee Movie",
+    "El origen"
+   ],
+   "titulo": "🧛🦇🏰 Empieza fácil… y acaba en 💤🌀🏙️ #shorts",
+   "url": "https://youtube.com/shorts/AJg_OZggl4Q",
+   "modo": "programado",
+   "publica": "2026-12-31T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261231-0128-2",
+   "fecha": "2026-12-31T01:36:09.000Z",
+   "tema": "país",
+   "palabras": [
+    "Cuba",
+    "Japón",
+    "Canadá",
+    "República Checa",
+    "Polonia",
+    "Lituania"
+   ],
+   "titulo": "🍣🗻🌸 Tienes 3 segundos: adivina el país #shorts",
+   "url": "https://youtube.com/shorts/pGRBuzyP9js",
+   "modo": "programado",
+   "publica": "2026-12-31T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261231-0128-3",
+   "fecha": "2026-12-31T01:36:11.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Doraemon",
+    "Gambito de dama",
+    "Sherlock",
+    "Dark"
+   ],
+   "titulo": "⛏️🕳️⏳ Sin opciones: ¿qué serie es? 📺 #shorts",
+   "url": "https://youtube.com/shorts/QyJnnYBdXJc",
+   "modo": "programado",
+   "publica": "2026-12-31T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261231-0128-4",
+   "fecha": "2026-12-31T01:36:14.000Z",
+   "tema": "película",
+   "palabras": [
+    "Jurassic Park",
+    "La sirenita",
+    "Tiburón",
+    "Frozen 2",
+    "Sharknado",
+    "Jurassic Park 3"
+   ],
+   "titulo": "🧜‍♀️🐚🦀 Tienes 3 segundos: adivina la película #shorts",
+   "url": "https://youtube.com/shorts/L1sYSkT6Tjk",
+   "modo": "programado",
+   "publica": "2027-01-01T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20261231-0128-5",
+   "fecha": "2026-12-31T01:36:17.000Z",
+   "tema": "país",
+   "palabras": [
+    "México",
+    "Ciudad del Vaticano",
+    "Maldivas",
+    "Nepal"
+   ],
+   "titulo": "Piensa rápido: ¿qué país es 🏔️🧗🛕? #shorts",
+   "url": "https://youtube.com/shorts/CzS2gT9QjQw",
+   "modo": "programado",
+   "publica": "2027-01-01T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20261231-0128-6",
+   "fecha": "2026-12-31T01:36:19.000Z",
+   "tema": "serie",
+   "palabras": [
+    "El juego del calamar",
+    "Paw Patrol",
+    "Vikingos",
+    "Alvin y las ardillas",
+    "The Office",
+    "The Good Doctor"
+   ],
+   "titulo": "6 series escondidas y ninguna pista 💼📎😂 #shorts",
+   "url": "https://youtube.com/shorts/qBV0HCQ21kw",
+   "modo": "programado",
+   "publica": "2027-01-01T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }
