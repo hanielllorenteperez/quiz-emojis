@@ -1,32 +1,6 @@
 {
- "leido": "2026-12-31 19:00 UTC",
+ "leido": "2026-12-31 20:37 UTC",
  "max_respuestas_hoy": 20,
- "videos": {
-  "X1FmrZd4LMo": {
-   "titulo": "🐓⚽🚢 Empieza fácil… y acaba en 🏔️🧗🛕 #shorts",
-   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n\nRespuestas:\n1. 🐓⚽🚢 → Portugal\n2. 🎡☕👑 → Reino Unido\n3. 🎎📱🥢 → Corea del Sur\n4. 🏔️🧗🛕 → Nepal\n\n#emojis #quiz #adivina #shorts\n\nMúsica: «Mischief Maker» Kevin MacLeod (incompetech.com), licencia CC BY 4.0."
-  }
- },
- "comentarios": [
-  {
-   "id": "Ugy2Ae0EGJzrBBQa_l54AaABAg",
-   "video": "X1FmrZd4LMo",
-   "autor": "@JovannyMedina-cm8nh",
-   "texto": "3/4",
-   "me_gusta": 0,
-   "fecha": "2026-12-31T15:32:33Z",
-   "respuestas_de_otros": [],
-   "video_titulo": "🐓⚽🚢 Empieza fácil… y acaba en 🏔️🧗🛕 #shorts"
-  },
-  {
-   "id": "Ugx13R2F0Zj2fAzCQ2N4AaABAg",
-   "video": "X1FmrZd4LMo",
-   "autor": "@jennycruz7639",
-   "texto": "3/4",
-   "me_gusta": 0,
-   "fecha": "2026-12-31T14:16:14Z",
-   "respuestas_de_otros": [],
-   "video_titulo": "🐓⚽🚢 Empieza fácil… y acaba en 🏔️🧗🛕 #shorts"
-  }
- ]
+ "videos": {},
+ "comentarios": []
 }
