@@ -43,6 +43,7 @@
   "país:India",
   "país:Indonesia",
   "país:Irak",
+  "país:Irlanda",
   "país:Irán",
   "país:Islandia",
   "país:Israel",
@@ -197,6 +198,7 @@
   "película:Luca",
   "película:Matrix",
   "película:Maze Runner",
+  "película:Mi pobre angelito",
   "película:Misión imposible",
   "película:Misión rescate",
   "película:Moana",
@@ -228,6 +230,7 @@
   "película:Speed Racer",
   "película:Spider-Man",
   "película:Spider-Man: de regreso a casa",
+  "película:Spider-Verse",
   "película:Super Mario Bros.",
   "película:Tarzán",
   "película:Terminator",
@@ -246,6 +249,7 @@
   "película:Volver al futuro",
   "película:WALL-E",
   "película:Wicked",
+  "película:Wish",
   "película:Wonka",
   "película:Zootopia",
   "serie:Alvin y las ardillas",
@@ -2387,6 +2391,114 @@
    "url": "https://youtube.com/shorts/qBV0HCQ21kw",
    "modo": "programado",
    "publica": "2027-01-01T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270101-0145-1",
+   "fecha": "2027-01-01T01:56:52.000Z",
+   "tema": "película",
+   "palabras": [
+    "Jurassic World",
+    "Elementos",
+    "Spider-Verse",
+    "El origen"
+   ],
+   "titulo": "💤🌀🏙️ ¿Puedes con la última? 🎬 #shorts",
+   "url": "https://youtube.com/shorts/WixvzcXeXyc",
+   "modo": "programado",
+   "publica": "2027-01-01T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270101-0145-2",
+   "fecha": "2027-01-01T01:56:54.000Z",
+   "tema": "país",
+   "palabras": [
+    "Estados Unidos",
+    "Perú",
+    "Canadá",
+    "Suecia",
+    "Irlanda",
+    "Mongolia"
+   ],
+   "titulo": "¿Reconoces el país en 🍁🏒🦫? 🌍 #shorts",
+   "url": "https://youtube.com/shorts/gJ7-AxhKciY",
+   "modo": "programado",
+   "publica": "2027-01-01T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270101-0145-3",
+   "fecha": "2027-01-01T01:56:56.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Tom y Jerry",
+    "The Big Bang Theory",
+    "Zack y Cody",
+    "The Resident"
+   ],
+   "titulo": "4 series escondidas y ninguna pista 🏥👨‍⚕️🩺 #shorts",
+   "url": "https://youtube.com/shorts/Ra93DrKuu88",
+   "modo": "programado",
+   "publica": "2027-01-01T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270101-0145-4",
+   "fecha": "2027-01-01T01:56:59.000Z",
+   "tema": "película",
+   "palabras": [
+    "Jurassic Park",
+    "Up",
+    "Dumbo",
+    "Mi pobre angelito",
+    "Wish",
+    "Los Superpets"
+   ],
+   "titulo": "🦖🏝️🧬 Empieza fácil… y acaba en 🐶🚀⚡ #shorts",
+   "url": "https://youtube.com/shorts/9lvlDwkHp3o",
+   "modo": "programado",
+   "publica": "2027-01-02T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270101-0145-5",
+   "fecha": "2027-01-01T01:57:02.000Z",
+   "tema": "país",
+   "palabras": [
+    "Suiza",
+    "Jamaica",
+    "República Checa",
+    "Liechtenstein"
+   ],
+   "titulo": "De ⌚🧀🏔️ a 🧀⛷️🏦: reto de países 🌍 #shorts",
+   "url": "https://youtube.com/shorts/DGgJ8wZVjqI",
+   "modo": "programado",
+   "publica": "2027-01-02T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270101-0145-6",
+   "fecha": "2027-01-01T01:57:05.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Los Simpson",
+    "Scooby-Doo",
+    "Phineas y Ferb",
+    "Escandalosos",
+    "Succession",
+    "Monk"
+   ],
+   "titulo": "6 series escondidas y ninguna pista 🎭💰👑 #shorts",
+   "url": "https://youtube.com/shorts/FHqUqw8gxyU",
+   "modo": "programado",
+   "publica": "2027-01-02T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }
