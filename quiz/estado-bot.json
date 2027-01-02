@@ -38,6 +38,7 @@
   "país:Francia",
   "país:Grecia",
   "país:Guatemala",
+  "país:Haití",
   "país:Honduras",
   "país:Hungría",
   "país:India",
@@ -101,6 +102,7 @@
   "película:Barbie",
   "película:Batman",
   "película:Bee Movie",
+  "película:Big Hero 6",
   "película:Blancanieves",
   "película:Bolt",
   "película:Buscando a Dory",
@@ -145,6 +147,7 @@
   "película:El show de Truman",
   "película:Elementos",
   "película:Elf",
+  "película:Emoji: la película",
   "película:Enredados",
   "película:Estación zombie",
   "película:Fiebre del sábado por la noche",
@@ -227,6 +230,7 @@
   "película:Sing",
   "película:Sing 2",
   "película:Sonic",
+  "película:Soul",
   "película:Speed Racer",
   "película:Spider-Man",
   "película:Spider-Man: de regreso a casa",
@@ -2499,6 +2503,114 @@
    "url": "https://youtube.com/shorts/FHqUqw8gxyU",
    "modo": "programado",
    "publica": "2027-01-02T15:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270102-0147-1",
+   "fecha": "2027-01-02T01:58:27.000Z",
+   "tema": "película",
+   "palabras": [
+    "Capitán América",
+    "King Kong",
+    "Big Hero 6",
+    "Náufrago"
+   ],
+   "titulo": "4 películas escondidas en emojis 🎬 #shorts",
+   "url": "https://youtube.com/shorts/kY8xRBbXKjw",
+   "modo": "programado",
+   "publica": "2027-01-02T18:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270102-0147-2",
+   "fecha": "2027-01-02T01:58:30.000Z",
+   "tema": "país",
+   "palabras": [
+    "Suiza",
+    "Estados Unidos",
+    "Países Bajos",
+    "Finlandia",
+    "Haití",
+    "Austria"
+   ],
+   "titulo": "¿Reconoces el país en 🧀🌷🚲? 🌍 #shorts",
+   "url": "https://youtube.com/shorts/D1SD68nC9_M",
+   "modo": "programado",
+   "publica": "2027-01-02T20:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270102-0147-3",
+   "fecha": "2027-01-02T01:58:33.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Merlina",
+    "Élite",
+    "Los expedientes secretos X",
+    "The Resident"
+   ],
+   "titulo": "¿Te atreves sin opciones? 🏥👨‍⚕️🩺 📺 #shorts",
+   "url": "https://youtube.com/shorts/3Azz_JM_4OY",
+   "modo": "programado",
+   "publica": "2027-01-02T23:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270102-0147-4",
+   "fecha": "2027-01-02T01:58:35.000Z",
+   "tema": "película",
+   "palabras": [
+    "Barbie",
+    "La guerra de las galaxias",
+    "Guardianes de la galaxia",
+    "Soul",
+    "Emoji: la película",
+    "Una aventura extraordinaria"
+   ],
+   "titulo": "De 👗👛💖 a 🌊🐅🚣: reto de películas 🎬 #shorts",
+   "url": "https://youtube.com/shorts/AhYUXPkmpKM",
+   "modo": "programado",
+   "publica": "2027-01-03T01:30:00.000Z",
+   "variante": "largo-intro",
+   "retos": 6
+  },
+  {
+   "nombre": "e20270102-0147-5",
+   "fecha": "2027-01-02T01:58:38.000Z",
+   "tema": "país",
+   "palabras": [
+    "España",
+    "Brasil",
+    "Croacia",
+    "Luxemburgo"
+   ],
+   "titulo": "🥘💃🐂 Empieza fácil… y acaba en 🏰🍷💶 #shorts",
+   "url": "https://youtube.com/shorts/aRXmPjsXT4A",
+   "modo": "programado",
+   "publica": "2027-01-03T13:00:00.000Z",
+   "variante": "corto-directo",
+   "retos": 4
+  },
+  {
+   "nombre": "e20270102-0147-6",
+   "fecha": "2027-01-02T01:58:41.000Z",
+   "tema": "serie",
+   "palabras": [
+    "Tom y Jerry",
+    "Dragon Ball",
+    "Vikingos",
+    "Cómo conocí a tu madre",
+    "Star Trek",
+    "The Bear"
+   ],
+   "titulo": "¿Te atreves sin opciones? 🐻🍳🔪 📺 #shorts",
+   "url": "https://youtube.com/shorts/jLe7y0Z_tpY",
+   "modo": "programado",
+   "publica": "2027-01-03T15:30:00.000Z",
    "variante": "largo-intro",
    "retos": 6
   }

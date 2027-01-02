@@ -189,3 +189,11 @@
 - 🦖🏝️🧬 Empieza fácil… y acaba en 🐶🚀⚡ #shorts → https://youtube.com/shorts/9lvlDwkHp3o (público el 2027-01-02T01:30:00.000Z UTC)
 - De ⌚🧀🏔️ a 🧀⛷️🏦: reto de países 🌍 #shorts → https://youtube.com/shorts/DGgJ8wZVjqI (público el 2027-01-02T13:00:00.000Z UTC)
 - 6 series escondidas y ninguna pista 🎭💰👑 #shorts → https://youtube.com/shorts/FHqUqw8gxyU (público el 2027-01-02T15:30:00.000Z UTC)
+
+### 2027-01-02 01:58 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/quiz-emojis/actions/runs/53231492614)
+- 4 películas escondidas en emojis 🎬 #shorts → https://youtube.com/shorts/kY8xRBbXKjw (público el 2027-01-02T18:00:00.000Z UTC)
+- ¿Reconoces el país en 🧀🌷🚲? 🌍 #shorts → https://youtube.com/shorts/D1SD68nC9_M (público el 2027-01-02T20:30:00.000Z UTC)
+- ¿Te atreves sin opciones? 🏥👨‍⚕️🩺 📺 #shorts → https://youtube.com/shorts/3Azz_JM_4OY (público el 2027-01-02T23:00:00.000Z UTC)
+- De 👗👛💖 a 🌊🐅🚣: reto de películas 🎬 #shorts → https://youtube.com/shorts/AhYUXPkmpKM (público el 2027-01-03T01:30:00.000Z UTC)
+- 🥘💃🐂 Empieza fácil… y acaba en 🏰🍷💶 #shorts → https://youtube.com/shorts/aRXmPjsXT4A (público el 2027-01-03T13:00:00.000Z UTC)
+- ¿Te atreves sin opciones? 🐻🍳🔪 📺 #shorts → https://youtube.com/shorts/jLe7y0Z_tpY (público el 2027-01-03T15:30:00.000Z UTC)
